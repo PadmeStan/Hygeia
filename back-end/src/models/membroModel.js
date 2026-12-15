@@ -59,6 +59,36 @@ class MembroModel {
     );
     return result.affectedRows;
   }
-}
 
+
+  // Procura CPF/SUS já usados por outro membro ou por algum titular.
+  // Retorna a lista de campos repetidos (ex.: ['CPF', 'Cartão do SUS']).
+  static async findDuplicados({ cpf, sus, ignorarId = null }) {
+    const condicoes = [];
+    const params = [];
+    if (cpf) { condicoes.push('cpf = ?'); params.push(cpf); }
+    if (sus) { condicoes.push('sus = ?'); params.push(sus); }
+    if (!condicoes.length) return [];
+
+    // Outros membros (na edição, ignora o próprio membro)
+    let sqlMembros = `SELECT cpf, sus FROM membros_familia WHERE (${condicoes.join(' OR ')})`;
+    const paramsMembros = [...params];
+    if (ignorarId) { sqlMembros += ' AND id <> ?'; paramsMembros.push(ignorarId); }
+    const [membros] = await db.execute(sqlMembros, paramsMembros);
+
+    // Titulares (tabela de usuários) -- ajuste o nome da tabela se for diferente
+    const [usuarios] = await db.execute(
+      `SELECT cpf, sus FROM usuarios WHERE (${condicoes.join(' OR ')})`,
+      params
+    );
+
+    const campos = new Set();
+    [...membros, ...usuarios].forEach((r) => {
+      if (cpf && r.cpf === cpf) campos.add('CPF');
+      if (sus && r.sus === sus) campos.add('Cartão do SUS');
+    });
+    return [...campos];
+  }
+
+}
 module.exports = MembroModel;

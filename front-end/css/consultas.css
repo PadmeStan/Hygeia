@@ -5,7 +5,9 @@
   gap: 24px;
 }
 
+
 /* TOPO + BANNER DECORATIVO ACIMA DAS TABS */
+
 
 .agendar-topo {
   display: flex;
@@ -13,9 +15,11 @@
   gap: 16px;
 }
 
+
 .agendar-topo h2 {
   margin: 0;
 }
+
 
 .agendar-banner {
   position: relative;
@@ -35,6 +39,7 @@
   border: 1px solid light-dark(#c7e2ff, #2a6099);
 }
 
+
 .agendar-banner::after {
   content: "";
   position: absolute;
@@ -46,6 +51,7 @@
   background: light-dark(#168cff18, #5cb2ff1f);
   pointer-events: none;
 }
+
 
 .agendar-banner-icone {
   width: 44px;
@@ -60,6 +66,7 @@
   background: linear-gradient(135deg, #168cff, #005bb5);
 }
 
+
 .agendar-banner-texto {
   display: flex;
   flex-direction: column;
@@ -67,6 +74,7 @@
   flex: 1;
   min-width: 0;
 }
+
 
 .agendar-banner-tag {
   font-size: 10px;
@@ -76,6 +84,7 @@
   color: light-dark(#0063be, #8cc8ff);
 }
 
+
 .agendar-banner-texto p {
   margin: 0;
   font-size: 12px;
@@ -83,6 +92,7 @@
   line-height: 1.45;
   color: light-dark(#2c5882, #dceeff);
 }
+
 
 .agendar-banner-detalhe {
   flex-shrink: 0;
@@ -96,20 +106,24 @@
   border: 1px solid light-dark(#b9daff, #326ca8);
 }
 
+
 .tittle-tab{
  font-size: 21pt;
   color: #4fa8e8;
   color: light-dark(#4fa8e8, #9ccfff);
-    
+   
   font-weight: 600;
   margin-top: 12px;
 }
 
+
 /* TABS */
+
 
 .tabs {
   width: 100%;
 }
+
 
 .tabs-header {
   display: flex;
@@ -119,6 +133,7 @@
   width: fit-content;
   position: relative;
 }
+
 
 .tab {
   background: none;
@@ -134,9 +149,11 @@
   transition: color 0.3s ease;
 }
 
+
 .tab.active {
   color: #168cff;
 }
+
 
 .tabs-divider {
   width: 2px;
@@ -144,6 +161,7 @@
   background: #9bcdff;
   border-radius: 10px;
 }
+
 
 .tabs-indicator {
   position: absolute;
@@ -156,11 +174,13 @@
   transition: transform 0.4s ease, width 0.4s ease;
 }
 
+
 .tabs-content {
   width: 100%;
   overflow: hidden;
   margin-top: 24px;
 }
+
 
 .tabs-track {
   display: flex;
@@ -168,6 +188,7 @@
   align-items: flex-start;
   transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1);
 }
+
 
 .tab-panel {
   flex: 0 0 50%;
@@ -181,11 +202,14 @@
   align-items: center;
 }
 
+
 .tabs-track.show-exames {
   transform: translateX(-50%);
 }
 
+
 /* GRID DE ESPECIALIDADES */
+
 
 .specialty-grid {
   display: grid;
@@ -194,6 +218,7 @@
   margin-top: 4px;
   width: 100%;
 }
+
 
 .specialty-item {
   display: flex;
@@ -204,6 +229,7 @@
   text-align: center;
   cursor: pointer;
 }
+
 
 .specialty-icon {
   -webkit-tap-highlight-color: transparent;
@@ -220,6 +246,7 @@
   transition: transform 0.35s ease, background-color 0.25s ease;
 }
 
+
 .specialty-label {
   font-size: 10px;
   font-weight: 600;
@@ -230,89 +257,108 @@
   transition: color 0.25s ease;
 }
 
+
 @media (hover: hover) {
   .specialty-item:hover .specialty-icon {
     transform: translateY(-3px) scale(1.06);
   }
+
 
   .specialty-item:hover .specialty-label {
     color: light-dark(#003b73, #c4f4f9);
   }
 }
 
+
 .specialty-item:active .specialty-icon {
   transform: scale(0.94);
   transition-duration: 0.2s;
 }
 
+
 /* CORES DAS ESPECIALIDADES */
+
 
 .bg-2 {
   background-color: light-dark(#7fcde680, #38bdf866);
   border-color: light-dark(#53a8c3, #7dd3fc);
 }
 
+
 .bg-3 {
   background-color: light-dark(#84c92980, #65a30d80);
   border-color: light-dark(#76b461, #a3e635);
 }
+
 
 .bg-4 {
   background-color: light-dark(#ae3aff80, #9333ea80);
   border-color: light-dark(#9e30ea, #c084fc);
 }
 
+
 .bg-5 {
   background-color: light-dark(#ff5aa580, #ec489980);
   border-color: light-dark(#ff5aa5, #f472b6);
 }
+
 
 .bg-6 {
   background-color: light-dark(#7f30e480, #7c3aed80);
   border-color: light-dark(#7f30e4, #a78bfa);
 }
 
+
 .bg-7 {
   background-color: light-dark(#0063a4BF, #0284c799);
   border-color: light-dark(#104271, #38bdf8);
 }
+
 
 .bg-8 {
   background-color: light-dark(#5cd6fd80, #06b6d480);
   border-color: light-dark(#15b0e1, #22d3ee);
 }
 
+
 .bg-9 {
   background-color: light-dark(#ed8f2180, #d9770680);
   border-color: light-dark(#ed8f21, #fbbf24);
 }
+
 
 .bg-10 {
   background-color: light-dark(#0063a480, #2563eb80);
   border-color: light-dark(#0063a4, #60a5fa);
 }
 
+
 .bg-11 {
   background-color: light-dark(#ff365980, #e11d4880);
   border-color: light-dark(#c52e48, #fb7185);
 }
+
 
 .bg-12 {
   background-color: light-dark(#dd611b80, #ea580c80);
   border-color: light-dark(#9f4512, #fb923c);
 }
 
+
 .bg-13 {
   background-color: light-dark(#ffd55780, #eab30873);
   border-color: light-dark(#d1a521, #fde047);
 }
+
 
 .bg-14 {
   background-color: light-dark(#83ce60BF, #16a34a80);
   border-color: light-dark(#11683f, #4ade80);
 }
 
+
 /* PAINEL DE CONSULTAS / DOCUMENTOS */
+
 
 .documentos-painel {
   display: none;
@@ -326,10 +372,12 @@
   box-sizing: border-box;
 }
 
+
 .documentos-painel.ativo {
   display: flex;
   animation: animarSubida 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
 
 @keyframes animarSubida {
   from {
@@ -342,6 +390,7 @@
   }
 }
 
+
 .painel-header {
   display: flex;
   justify-content: space-between;
@@ -350,12 +399,14 @@
   gap: 16px;
 }
 
+
 .painel-controles {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
 }
+
 
 .dados-titulo {
   font-size: 18pt;
@@ -364,11 +415,13 @@
   margin: 0 0 6px;
 }
 
+
 .dados-contador {
   font-size: 10pt;
   color: light-dark(#64748b, #b0d4ff);
   margin: 0;
 }
+
 
 .painel-divisor {
   border: none;
@@ -377,12 +430,14 @@
   margin: 0;
 }
 
+
 .lista-documentos {
   display: flex;
   flex-direction: column;
   gap: 14px;
   min-height: 100px;
 }
+
 
 .doc-card {
   background-color: light-dark(#f8fafc, #13385e);
@@ -396,17 +451,20 @@
   transition: all 0.2s ease;
 }
 
+
 .doc-card:hover {
   background-color: light-dark(#f0f7ff, #1a4573);
   border-color: #379dff;
   transform: translateX(4px);
 }
 
+
 .doc-info {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
+
 
 .doc-info h4 {
   font-size: 11pt;
@@ -415,6 +473,7 @@
   margin: 0;
 }
 
+
 .doc-info p {
   font-size: 9pt;
   line-height: 1.45;
@@ -422,12 +481,14 @@
   margin: 0;
 }
 
+
 .situacao-texto {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-weight: 700;
 }
+
 
 .situacao-texto::before {
   content: "";
@@ -438,17 +499,23 @@
   display: inline-block;
 }
 
+
 .situacao-texto.agendada { color: light-dark(#4e8f0d, #9be84b); }
 .situacao-texto.agendada::before { background: #76c822; }
+
 
 .situacao-texto.processo { color: light-dark(#a67c00, #ffd84d); }
 .situacao-texto.processo::before { background: #f5c400; }
 
+
 .situacao-texto.cancelada { color: light-dark(#c41e58, #ff7aa8); }
 .situacao-texto.cancelada::before { background: #d92c68; }
 
+
 .situacao-texto.pendente { color: light-dark(#006fbe, #7cc0ff); }
 .situacao-texto.pendente::before { background: #168cff; }
+
+
 
 
     /*painel sem marcações*/
@@ -461,12 +528,14 @@
   max-width: 100%;
 }
 
+
 .estado-vazio h4 {
   margin: 0;
   font-size: 13pt;
   font-weight: 700;
   color: light-dark(#0f3f6e, #ffffff);
 }
+
 
 .estado-vazio p {
   margin: 0;
@@ -477,6 +546,9 @@
 
 
 
+
+
+
 .doc-acoes {
   display: flex;
   flex-wrap: wrap;
@@ -484,6 +556,7 @@
   gap: 10px;
   flex-shrink: 0;
 }
+
 
 .btn-doc {
   border: 1px solid light-dark(#379dff, #4da6ff);
@@ -499,9 +572,11 @@
   transition: all 0.2s ease;
 }
 
+
 .btn-doc:hover {
   background-color: light-dark(#e0f2fe, #194878);
 }
+
 
 .btn-doc.primary {
   background-color: light-dark(#006fbe, #168cff);
@@ -509,9 +584,11 @@
   border-color: transparent;
 }
 
+
 .btn-doc.primary:hover {
   background-color: light-dark(#0053a0, #0d72d6);
 }
+
 
 .historico-btn {
   border: none;
@@ -531,12 +608,15 @@
   gap: 10px;
 }
 
+
 .historico-btn:hover {
   background: #0068be;
   transform: translateY(-2px);
 }
 
+
 /* RESPONSIVIDADE */
+
 
 @media (max-width: 768px) {
   .specialty-grid {
@@ -544,21 +624,25 @@
     gap: 18px 12px;
   }
 
+
   .agendar-banner {
     padding: 14px 16px;
     gap: 14px;
   }
 }
 
+
 @media (max-width: 720px) {
   .header-and-main main {
     margin-right: 0;
   }
 
+
   .documentos-painel {
     padding: 20px 16px;
     border-radius: 16px;
   }
+
 
   .doc-card {
     flex-direction: column;
@@ -567,14 +651,17 @@
     padding: 16px;
   }
 
+
   .doc-card:hover {
     transform: none;
   }
+
 
   .doc-acoes {
     justify-content: stretch;
     gap: 8px;
   }
+
 
   .doc-acoes .btn-doc {
     flex: 1 1 auto;
@@ -582,15 +669,18 @@
   }
 }
 
+
 @media (max-width: 540px) {
   .agendar-banner {
     flex-wrap: wrap;
   }
 
+
   .agendar-banner-detalhe {
     align-self: flex-start;
   }
 }
+
 
 @media (max-width: 480px) {
   .specialty-grid {
@@ -599,7 +689,8 @@
   }
 }
 
-    
+
+   
 /* MODAL / API POPOVER */
 .modal-overlay {
   position: fixed;
@@ -621,6 +712,7 @@
   transition: opacity 0.25s ease 0s, visibility 0s linear 0.25s;
 }
 
+
 .modal-overlay.aberto {
   /* Aberto: espera 0.18s para o usuário ver o clique */
   opacity: 1;
@@ -629,10 +721,12 @@
   transition: opacity 0.28s ease 0.18s, visibility 0s linear 0.18s;
 }
 
+
 html:has(.modal-overlay.aberto),
 body:has(.modal-overlay.aberto) {
   overflow: hidden;
 }
+
 
 .modal-box {
   background-color: #f4f9ff;
@@ -659,6 +753,7 @@ body:has(.modal-overlay.aberto) {
     border-color 0.2s ease;
 }
 
+
 .modal-overlay.aberto .modal-box {
   /* Entrando: mesmo atraso de 0.18s do fundo */
   opacity: 1;
@@ -667,6 +762,7 @@ body:has(.modal-overlay.aberto) {
     opacity 0.3s ease 0.18s,
     transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) 0.18s;
 }
+
 
 .modal-titulo {
   font-size: 18pt;
@@ -677,10 +773,12 @@ body:has(.modal-overlay.aberto) {
   flex-shrink: 0;
 }
 
+
 .modal-titulo i {
   color: #168cff;
   color: light-dark(#168cff, #5cb2ff);
 }
+
 
 .modal-subtitulo {
   font-size: 10pt;
@@ -691,6 +789,7 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.45;
   flex-shrink: 0;
 }
+
 
 /* GRID ROLÁVEL PARA N MEMBROS */
 .membros-grid {
@@ -704,19 +803,23 @@ body:has(.modal-overlay.aberto) {
   min-height: 120px;
 }
 
+
 .membros-grid::-webkit-scrollbar {
   width: 6px;
 }
 
+
 .membros-grid::-webkit-scrollbar-track {
   background: transparent;
 }
+
 
 .membros-grid::-webkit-scrollbar-thumb {
   background-color: #c2dcf7;
   background-color: light-dark(#c2dcf7, #1e4b7a);
   border-radius: 999px;
 }
+
 
 .membro-item {
   cursor: pointer;
@@ -738,6 +841,7 @@ body:has(.modal-overlay.aberto) {
   user-select: none;
 }
 
+
 .membro-item:hover {
   background-color: #f0f7ff;
   background-color: light-dark(#f0f7ff, #164270);
@@ -746,9 +850,11 @@ body:has(.modal-overlay.aberto) {
   transform: translateY(-2px);
 }
 
+
 .membro-item:active {
   transform: scale(0.97);
 }
+
 
 /* INTERAÇÃO FORTE E CLARA QUANDO SELECIONADO */
 .membro-item.selecionado {
@@ -758,6 +864,7 @@ body:has(.modal-overlay.aberto) {
   border: 1.5px solid light-dark(#168cff, #5cb2ff);
   transform: translateY(-3px);
 }
+
 
 .membro-avatar {
   width: 64px;
@@ -785,6 +892,7 @@ body:has(.modal-overlay.aberto) {
     transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+
 .membro-avatar::before {
   content: "";
   position: absolute;
@@ -795,21 +903,25 @@ body:has(.modal-overlay.aberto) {
   transition: border-color 0.2s ease;
 }
 
+
 .membro-avatar img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
+
 .membro-avatar i {
   color: inherit;
   color: light-dark(inherit,#fff);
 }
 
+
 .membro-item:hover .membro-avatar {
   border-color: #168cff;
   border-color: light-dark(#168cff, #5cb2ff);
 }
+
 
 .membro-item.selecionado .membro-avatar {
   background-color: #168cff;
@@ -820,9 +932,11 @@ body:has(.modal-overlay.aberto) {
   transform: scale(1.07);
 }
 
+
 .membro-item.selecionado .membro-avatar::before {
   border-color: #ffffff;
 }
+
 
 .membro-nome,
 .membro-sobrenome {
@@ -833,6 +947,7 @@ body:has(.modal-overlay.aberto) {
   transition: color 0.2s ease;
 }
 
+
 .membro-nome {
   font-size: 9.5pt;
   font-weight: 700;
@@ -840,6 +955,7 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#003566, #ffffff);
   line-height: 1.3;
 }
+
 
 .membro-sobrenome {
   font-size: 8.5pt;
@@ -849,20 +965,24 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.3;
 }
 
+
 .membro-item:hover .membro-nome {
   color: #004aad;
   color: light-dark(#004aad, #c4f4f9);
 }
+
 
 .membro-item.selecionado .membro-nome {
   color: #004aad;
   color: light-dark(#004aad, #ffffff);
 }
 
+
 .membro-item.selecionado .membro-sobrenome {
   color: #0068be;
   color: light-dark(#0068be, #c4f4f9);
 }
+
 
 /* BOTÕES PRESERVADOS */
 .modal-actions {
@@ -875,6 +995,7 @@ body:has(.modal-overlay.aberto) {
   flex-shrink: 0;
 }
 
+
 .btn-cancelar-modal,
 .btn-continuar-modal {
   padding: 9px 22px;
@@ -886,6 +1007,7 @@ body:has(.modal-overlay.aberto) {
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
+
 .btn-cancelar-modal {
   background-color: #ffffff;
   background-color: light-dark(#ffffff, #103254);
@@ -895,10 +1017,12 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#006fbe, #9ccfff);
 }
 
+
 .btn-cancelar-modal:hover {
   background-color: #e0f2fe;
   background-color: light-dark(#e0f2fe, #194878);
 }
+
 
 .btn-continuar-modal {
   background-color: #168cff;
@@ -907,15 +1031,18 @@ body:has(.modal-overlay.aberto) {
   border: 1px solid transparent;
 }
 
+
 .btn-continuar-modal:disabled {
   opacity: 0.4;
   cursor: not-allowed;
 }
 
+
 .btn-continuar-modal:not(:disabled):hover {
   background-color: #0068be;
   background-color: light-dark(#0068be, #0d72d6);
 }
+
 
 @media (max-width: 720px) {
   .modal-box {
@@ -924,19 +1051,23 @@ body:has(.modal-overlay.aberto) {
     border-radius: 16px;
   }
 
+
   .membros-grid {
     grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
     gap: 10px;
   }
+
 
   .membro-avatar {
     width: 56px;
     height: 56px;
   }
 
+
   .modal-actions {
     flex-direction: column-reverse;
   }
+
 
   .btn-cancelar-modal,
   .btn-continuar-modal {
@@ -949,8 +1080,15 @@ body:has(.modal-overlay.aberto) {
 
 
 
+
+
+
+
+
+
 :root {
   color-scheme: light dark;
+
 
   --blue-dark: light-dark(#0f4fa8, #6ba8ff);
   --blue: light-dark(#1f6fe0, #4d94ff);
@@ -966,6 +1104,7 @@ body:has(.modal-overlay.aberto) {
   --border: light-dark(#e3ecf7, #223854);
   --blue-light: light-dark(#eaf2fd, #14263d);
 
+
   /* Superfícies específicas da seção de consulta */
   --surface-subtle: light-dark(#eef5fd, #122238);
   --surface-card: light-dark(#ffffff, #15273f);
@@ -979,6 +1118,7 @@ body:has(.modal-overlay.aberto) {
   --ubs-address-text: light-dark(#9bbfd9, #9ec0dc);
   --confirm-card-bg: light-dark(#0f4fa8, #132d52);
 
+
   /* Status */
   --status-agendada: light-dark(#3fb96a, #4cd17c);
   --status-processo: light-dark(#f0b429, #f5c249);
@@ -986,13 +1126,15 @@ body:has(.modal-overlay.aberto) {
   --status-pendente: light-dark(#3b8bea, #5ca1f5);
 }
 
+
 /* ── ACESSIBILIDADE DE FOCO ─────────────────────────── *
 .consulta-section :is(button, [role="button"], .ubs-card, .cal-dia):focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 2px;
 }
 
-/* ── STEPS HEADER ───────────────────────────────────── 
+
+/* ── STEPS HEADER ─────────────────────────────────────
 .steps-header {
   display: flex;
   align-items: center;
@@ -1004,6 +1146,7 @@ body:has(.modal-overlay.aberto) {
   overflow: hidden;
   box-shadow: 0 2px 10px light-dark(rgba(15, 79, 168, 0.05), rgba(0, 0, 0, 0.25));
 }
+
 
 .step-tab {
   flex: 1;
@@ -1023,9 +1166,11 @@ body:has(.modal-overlay.aberto) {
   transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
+
 .step-tab i {
   font-size: 16px;
 }
+
 
 .step-tab.active {
   color: var(--blue-dark);
@@ -1033,6 +1178,7 @@ body:has(.modal-overlay.aberto) {
   background: var(--surface-card);
   box-shadow: 0 2px 8px light-dark(rgba(15, 79, 168, 0.08), rgba(0, 0, 0, 0.2));
 }
+
 
 .step-num {
   width: 26px;
@@ -1049,13 +1195,16 @@ body:has(.modal-overlay.aberto) {
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
+
 .step-tab.active .step-num {
   background: var(--blue-dark);
 }
 
+
 .step-tab.done .step-num {
   background: var(--status-agendada);
 }
+
 
 .step-divider {
   width: 1px;
@@ -1064,14 +1213,18 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 .agendamento-wrapper {
   width: 100%;
 }
+
 
 /* ── BARRA DE ETAPAS COM PROGRESSO E BOLINHA VERDE ──── *
 .steps-header {
   --progress: 0;
   --track-inset: 16.666%;
+
 
   position: relative;
   display: grid;
@@ -1085,6 +1238,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 24px;
 }
 
+
 .steps-header::before {
   content: "";
   position: absolute;
@@ -1096,6 +1250,7 @@ body:has(.modal-overlay.aberto) {
   background: light-dark(rgba(15, 79, 168, 0.14), rgba(107, 168, 255, 0.16));
   z-index: 0;
 }
+
 
 .steps-header::after {
   content: "";
@@ -1110,9 +1265,11 @@ body:has(.modal-overlay.aberto) {
   z-index: 1;
 }
 
+
 .steps-header[data-progress="1"] { --progress: 0; }
 .steps-header[data-progress="2"] { --progress: 0.5; }
 .steps-header[data-progress="3"] { --progress: 1; }
+
 
 .step-tab {
   position: relative;
@@ -1131,10 +1288,12 @@ body:has(.modal-overlay.aberto) {
   transition: color 0.2s ease, opacity 0.2s ease;
 }
 
+
 .step-tab:disabled {
   cursor: default;
   opacity: 0.75;
 }
+
 
 .step-dot {
   width: 34px;
@@ -1152,14 +1311,17 @@ body:has(.modal-overlay.aberto) {
   transition: all 0.22s ease;
 }
 
+
 .step-check {
   display: none;
   font-size: 13px;
 }
 
+
 .step-tab.active {
   color: var(--blue-dark);
 }
+
 
 .step-tab.active .step-dot {
   background: var(--blue-dark);
@@ -1169,9 +1331,11 @@ body:has(.modal-overlay.aberto) {
   box-shadow: 0 0 0 5px light-dark(rgba(31, 111, 224, 0.16), rgba(107, 168, 255, 0.2));
 }
 
+
 .step-tab.done {
   color: var(--text-dark);
 }
+
 
 .step-tab.done .step-dot {
   background: var(--status-agendada);
@@ -1180,13 +1344,16 @@ body:has(.modal-overlay.aberto) {
   box-shadow: 0 0 0 4px light-dark(rgba(63, 185, 106, 0.2), rgba(76, 209, 124, 0.22));
 }
 
+
 .step-tab.done .step-num {
   display: none;
 }
 
+
 .step-tab.done .step-check {
   display: inline-block;
 }
+
 
 .step-label {
   font-size: 13px;
@@ -1196,9 +1363,11 @@ body:has(.modal-overlay.aberto) {
   gap: 6px;
 }
 
+
 .step-tab.active .step-label {
   font-weight: 700;
 }
+
 
 /* ── CABEÇALHOS E PILLS DE UX DAS ETAPAS ────────────── *
 .ubs-header-bar {
@@ -1210,6 +1379,7 @@ body:has(.modal-overlay.aberto) {
   padding: 18px 24px 14px;
 }
 
+
 .ubs-header-bar .ubs-section-title {
   padding: 0;
   display: flex;
@@ -1217,10 +1387,12 @@ body:has(.modal-overlay.aberto) {
   gap: 8px;
 }
 
+
 .ubs-hint {
   font-size: 12px;
   color: var(--ubs-address-text);
 }
+
 
 .etapa-topo {
   display: flex;
@@ -1231,15 +1403,18 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 20px;
 }
 
+
 .etapa-topo .agendar-titulo {
   margin-bottom: 4px;
 }
+
 
 .etapa-subtitulo {
   font-size: 13px;
   color: var(--text-muted);
   margin: 0;
 }
+
 
 .selecao-pill {
   background: var(--blue-light);
@@ -1251,11 +1426,13 @@ body:has(.modal-overlay.aberto) {
   font-weight: 600;
 }
 
+
 .selecao-pill.completa {
   background: light-dark(rgba(63, 185, 106, 0.16), rgba(76, 209, 124, 0.18));
   color: light-dark(#1d7a3e, #7be6a0);
   border-color: var(--status-agendada);
 }
+
 
 .horarios-card {
   background: var(--surface-subtle);
@@ -1264,9 +1441,11 @@ body:has(.modal-overlay.aberto) {
   padding: 16px;
 }
 
+
 .horarios-header {
   margin-bottom: 12px;
 }
+
 
 .bloco-label {
   font-size: 12px;
@@ -1278,6 +1457,7 @@ body:has(.modal-overlay.aberto) {
   align-items: center;
   gap: 6px;
 }
+
 
 /* ── CONFIRMAÇÃO E ALERTA ───────────────────────────── *
 .alerta-erro {
@@ -1291,6 +1471,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 16px;
 }
 
+
 .confirmacao-banner {
   background: var(--surface-subtle);
   border: 1px solid var(--border);
@@ -1300,6 +1481,7 @@ body:has(.modal-overlay.aberto) {
   align-items: center;
   gap: 16px;
 }
+
 
 .confirmacao-icone {
   width: 48px;
@@ -1314,6 +1496,7 @@ body:has(.modal-overlay.aberto) {
   flex-shrink: 0;
 }
 
+
 .confirmacao-banner h2 {
   font-size: 19px;
   font-weight: 700;
@@ -1321,11 +1504,13 @@ body:has(.modal-overlay.aberto) {
   margin: 0 0 4px;
 }
 
+
 .confirmacao-banner p {
   font-size: 13px;
   color: var(--text-muted);
   margin: 0;
 }
+
 
 .btn-confirmar,
 .btn-voltar {
@@ -1334,24 +1519,29 @@ body:has(.modal-overlay.aberto) {
   gap: 8px;
 }
 
+
 .btn-confirmar-final {
   background: var(--status-agendada);
   color: #ffffff;
 }
 
+
 .btn-confirmar-final:not(:disabled):hover {
   background: light-dark(#32a159, #3bb868);
 }
+
 
 @media (max-width: 600px) {
   .steps-header {
     padding: 14px 8px 12px;
   }
 
+
   .steps-header::before,
   .steps-header::after {
     top: 28px;
   }
+
 
   .step-dot {
     width: 30px;
@@ -1359,19 +1549,25 @@ body:has(.modal-overlay.aberto) {
     font-size: 12px;
   }
 
+
   .step-label {
     font-size: 11.5px;
   }
 
+
   .step-label i {
     display: none;
   }
+
 
   .confirmacao-banner {
     flex-direction: column;
     text-align: center;
   }
 }
+
+
+
 
 
 
@@ -1385,6 +1581,7 @@ body:has(.modal-overlay.aberto) {
   /*box-shadow: 0 8px 24px light-dark(rgba(26, 58, 92, 0.14), rgba(0, 0, 0, 0.35));*
 }
 
+
 .ubs-section-title {
   font-size: 15px;
   font-weight: 700;
@@ -1394,6 +1591,7 @@ body:has(.modal-overlay.aberto) {
   padding: 18px 24px 14px;
 }
 
+
 .ubs-grid {
   /*display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));*
@@ -1401,6 +1599,7 @@ body:has(.modal-overlay.aberto) {
   gap: 16px;
   padding: 0 24px 24px;
 }
+
 
 .ubs-card {
   background: var(--ubs-card-bg);
@@ -1414,16 +1613,19 @@ body:has(.modal-overlay.aberto) {
   border: 1.5px solid #6cd3ff;
 }
 
+
 .ubs-card:hover {
   background: var(--ubs-card-hover);
   transform: translateY(-2px);
 }
+
 
 .ubs-card.selecionada {
   border-color: var(--ubs-accent);
   background: var(--ubs-card-hover);
   box-shadow: 0 0 0 3px light-dark(rgba(90, 180, 240, 0.22), rgba(105, 190, 255, 0.18));
 }
+
 
 .ubs-card-header {
   display: flex;
@@ -1433,11 +1635,13 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 6px;
 }
 
+
 .ubs-nome {
   font-size: 14px;
   font-weight: 700;
   color: var(--text-on-blue);
 }
+
 
 .badge-proxima {
   background: var(--ubs-accent);
@@ -1450,6 +1654,7 @@ body:has(.modal-overlay.aberto) {
   white-space: nowrap;
 }
 
+
 .ubs-endereco {
   font-size: 12px;
   color: var(--ubs-address-text);
@@ -1457,16 +1662,19 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.45;
 }
 
+
 .ubs-distancia {
   font-weight: 700;
   color: var(--text-on-blue);
 }
+
 
 .ubs-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
+
 
 .btn-mapa {
   background: transparent;
@@ -1483,9 +1691,11 @@ body:has(.modal-overlay.aberto) {
   transition: background 0.15s ease, color 0.15s ease;
 }
 
+
 .btn-mapa:hover {
   background: light-dark(rgba(90, 180, 240, 0.14), rgba(105, 190, 255, 0.16));
 }
+
 
 .btn-confirmar-ubs {
   background: var(--ubs-accent);
@@ -1499,13 +1709,16 @@ body:has(.modal-overlay.aberto) {
   transition: background 0.15s ease, transform 0.12s ease;
 }
 
+
 .btn-confirmar-ubs:hover {
   background: var(--ubs-accent-hover);
 }
 
+
 .btn-confirmar-ubs:active {
   transform: scale(0.98);
 }
+
 
 /* ── ETAPA 2: AGENDAR ───────────────────────────────── *
 .agendar-layout {
@@ -1514,10 +1727,12 @@ body:has(.modal-overlay.aberto) {
   align-items: flex-start;
 }
 
+
 .agendar-left {
   flex: 1;
   min-width: 0;
 }
+
 
 .agendar-titulo {
   font-size: 18px;
@@ -1527,6 +1742,7 @@ body:has(.modal-overlay.aberto) {
   letter-spacing: 0.4px;
   margin-bottom: 18px;
 }
+
 
 .ubs-detalhe {
   background: var(--surface-subtle);
@@ -1539,6 +1755,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 20px;
 }
 
+
 .ubs-foto {
   width: 150px;
   height: 100px;
@@ -1548,12 +1765,14 @@ body:has(.modal-overlay.aberto) {
   background: var(--surface-highlight);
 }
 
+
 .ubs-info-titulo {
   font-size: 15px;
   font-weight: 700;
   color: var(--blue);
   margin-bottom: 8px;
 }
+
 
 .ubs-info-label {
   font-size: 10px;
@@ -1564,6 +1783,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 2px;
 }
 
+
 .ubs-info-val {
   font-size: 12px;
   color: var(--text-dark);
@@ -1571,15 +1791,18 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.45;
 }
 
+
 .ubs-info-val:last-child {
   margin-bottom: 0;
 }
+
 
 .horarios-lista {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
 }
+
 
 .btn-horario {
   background: var(--surface-card);
@@ -1593,16 +1816,19 @@ body:has(.modal-overlay.aberto) {
   transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, transform 0.12s ease;
 }
 
+
 .btn-horario:hover {
   border-color: var(--blue);
   background: var(--blue-light);
 }
+
 
 .btn-horario.selecionado {
   background: var(--blue-dark);
   color: var(--text-on-blue);
   border-color: var(--blue-dark);
 }
+
 
 /* ── CALENDÁRIO ─────────────────────────────────────── *
 .calendario-box {
@@ -1614,12 +1840,14 @@ body:has(.modal-overlay.aberto) {
   padding: 16px;
 }
 
+
 .cal-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-bottom: 12px;
 }
+
 
 .cal-header button {
   background: transparent;
@@ -1632,15 +1860,18 @@ body:has(.modal-overlay.aberto) {
   transition: background 0.15s ease;
 }
 
+
 .cal-header button:hover {
   background: var(--blue-light);
 }
+
 
 #cal-mes-ano {
   font-size: 14px;
   font-weight: 700;
   color: var(--blue-dark);
 }
+
 
 .cal-dias-semana {
   display: grid;
@@ -1655,11 +1886,13 @@ body:has(.modal-overlay.aberto) {
   border-bottom: 1px solid var(--border);
 }
 
+
 .cal-dias {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
   gap: 3px;
 }
+
 
 .cal-dia {
   aspect-ratio: 1;
@@ -1673,9 +1906,11 @@ body:has(.modal-overlay.aberto) {
   transition: background 0.12s ease, color 0.12s ease;
 }
 
+
 .cal-dia:hover:not(.vazio):not(.passado) {
   background: var(--blue-light);
 }
+
 
 .cal-dia.passado {
   color: var(--text-muted);
@@ -1683,9 +1918,11 @@ body:has(.modal-overlay.aberto) {
   cursor: not-allowed;
 }
 
+
 .cal-dia.vazio {
   cursor: default;
 }
+
 
 .cal-dia.hoje {
   font-weight: 700;
@@ -1693,12 +1930,14 @@ body:has(.modal-overlay.aberto) {
   box-shadow: inset 0 0 0 1.5px var(--blue);
 }
 
+
 .cal-dia.selecionado {
   background: var(--blue-dark);
   color: var(--text-on-blue);
   font-weight: 700;
   box-shadow: none;
 }
+
 
 /* ── STEP ACTIONS ───────────────────────────────────── *
 .step-actions {
@@ -1708,6 +1947,7 @@ body:has(.modal-overlay.aberto) {
   gap: 12px;
   margin-top: 24px;
 }
+
 
 .btn-voltar {
   background: transparent;
@@ -1724,9 +1964,11 @@ body:has(.modal-overlay.aberto) {
   transition: background 0.15s ease;
 }
 
+
 .btn-voltar:hover {
   background: var(--blue-light);
 }
+
 
 .btn-confirmar {
   background: var(--blue-dark);
@@ -1740,18 +1982,22 @@ body:has(.modal-overlay.aberto) {
   transition: background 0.15s ease, opacity 0.15s ease, transform 0.12s ease;
 }
 
+
 .btn-confirmar:disabled {
   opacity: 0.4;
   cursor: not-allowed;
 }
 
+
 .btn-confirmar:not(:disabled):hover {
   background: var(--blue);
 }
 
+
 .btn-confirmar:not(:disabled):active {
   transform: scale(0.98);
 }
+
 
 /* ── ETAPA 3: CONFIRMAÇÃO ───────────────────────────── *
 .confirmacao-box {
@@ -1759,6 +2005,7 @@ body:has(.modal-overlay.aberto) {
   flex-direction: column;
   gap: 20px;
 }
+
 
 .confirmacao-sucesso {
   background: var(--surface-highlight);
@@ -1768,6 +2015,7 @@ body:has(.modal-overlay.aberto) {
   text-align: center;
 }
 
+
 .confirmacao-sucesso h2 {
   font-size: 20px;
   font-weight: 700;
@@ -1775,9 +2023,11 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 10px;
 }
 
+
 .confirmacao-sucesso h2 i {
   color: var(--status-agendada);
 }
+
 
 .confirmacao-sucesso p {
   font-size: 13px;
@@ -1787,11 +2037,13 @@ body:has(.modal-overlay.aberto) {
   margin: 0 auto;
 }
 
+
 .confirmacao-bottom {
   display: flex;
   gap: 20px;
   align-items: flex-start;
 }
+
 
 .confirmacao-detalhes {
   flex: 1;
@@ -1803,6 +2055,7 @@ body:has(.modal-overlay.aberto) {
   box-shadow: 0 6px 20px light-dark(rgba(15, 79, 168, 0.18), rgba(0, 0, 0, 0.35));
 }
 
+
 .confirmacao-detalhes h3 {
   font-size: 15px;
   font-weight: 700;
@@ -1812,10 +2065,12 @@ body:has(.modal-overlay.aberto) {
   gap: 8px;
 }
 
+
 .detalhe-item {
   border-top: 1px solid light-dark(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.12));
   padding: 11px 0;
 }
+
 
 .detalhe-label {
   font-size: 11px;
@@ -1826,11 +2081,13 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 3px;
 }
 
+
 .detalhe-valor {
   font-size: 14px;
   font-weight: 600;
   color: var(--text-on-blue);
 }
+
 
 .proximos-passos {
   width: 250px;
@@ -1840,6 +2097,7 @@ body:has(.modal-overlay.aberto) {
   border-radius: 16px;
   padding: 20px;
 }
+
 
 .proximos-passos h4 {
   font-size: 13px;
@@ -1851,6 +2109,7 @@ body:has(.modal-overlay.aberto) {
   gap: 6px;
 }
 
+
 .proximos-passos ul {
   list-style: none;
   padding: 0;
@@ -1859,6 +2118,7 @@ body:has(.modal-overlay.aberto) {
   flex-direction: column;
   gap: 10px;
 }
+
 
 .proximos-passos li {
   font-size: 12px;
@@ -1869,16 +2129,19 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.45;
 }
 
+
 .proximos-passos li i {
   color: var(--status-agendada);
   margin-top: 2px;
   flex-shrink: 0;
 }
 
+
 /* ── ETAPA VISIBILIDADE & RESPONSIVIDADE ────────────── *
 .etapa {
   width: 100%;
 }
+
 
 @media (max-width: 860px) {
   .agendar-layout,
@@ -1886,25 +2149,30 @@ body:has(.modal-overlay.aberto) {
     flex-direction: column;
   }
 
+
   .calendario-box,
   .proximos-passos {
     width: 100%;
   }
 }
 
+
 @media (max-width: 680px) {
   .ubs-grid {
     grid-template-columns: 1fr;
   }
 
+
   .ubs-detalhe {
     flex-direction: column;
   }
+
 
   .ubs-foto {
     width: 100%;
     height: 150px;
   }
+
 
   .step-tab {
     font-size: 12px;
@@ -1924,9 +2192,22 @@ body:has(.modal-overlay.aberto) {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 /* ========================================
    TELA DE AGENDAMENTO
 ======================================== */
+
 
 .agendamento-wrapper {
   width: 100%;
@@ -1939,9 +2220,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    BARRA DE ETAPAS
 ======================================== */
+
 
 .steps-header {
   width: 100%;
@@ -1954,6 +2238,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 12px;
 }
 
+
 .steps-header::before,
 .steps-header::after {
   content: "";
@@ -1965,31 +2250,38 @@ body:has(.modal-overlay.aberto) {
   z-index: -1;
 }
 
+
 .steps-header::before {
   width: 75%;
   background: light-dark(#dceafa, #315c87);
 }
+
 
 .steps-header::after {
   background: #168cff;
   transition: width .4s ease;
 }
 
+
 .steps-header[data-progress="1"]::after {
   width: 0%;
 }
+
 
 .steps-header[data-progress="2"]::after {
   width: 25%;
 }
 
+
 .steps-header[data-progress="3"]::after {
   width: 50%;
 }
 
+
 .steps-header[data-progress="4"]::after {
   width: 75%;
 }
+
 
 .step-tab {
   width: 25%;
@@ -2006,6 +2298,7 @@ body:has(.modal-overlay.aberto) {
   transition: color .3s ease;
 }
 
+
 .step-number {
   width: 40px;
   height: 40px;
@@ -2021,9 +2314,11 @@ body:has(.modal-overlay.aberto) {
   transition: .3s ease;
 }
 
+
 .step-tab.active {
   color: #168cff;
 }
+
 
 .step-tab.active .step-number {
   background: #168cff;
@@ -2032,9 +2327,11 @@ body:has(.modal-overlay.aberto) {
   box-shadow: 0 0 0 5px #168cff20;
 }
 
+
 .step-tab.done {
   color: light-dark(#176fc1, #83c5ff);
 }
+
 
 .step-tab.done .step-number {
   background: #168cff;
@@ -2043,9 +2340,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    ESTRUTURA DAS ETAPAS
 ======================================== */
+
 
 .etapa {
   width: 100%;
@@ -2055,11 +2355,13 @@ body:has(.modal-overlay.aberto) {
   animation: aparecer-etapa .35s ease;
 }
 
+
 @keyframes aparecer-etapa {
   from {
     opacity: 0;
     transform: translateY(8px);
   }
+
 
   to {
     opacity: 1;
@@ -2068,9 +2370,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    TÍTULOS DO TOPO
 ======================================== */
+
 
 .etapa-topo {
   width: 100%;
@@ -2079,6 +2384,7 @@ body:has(.modal-overlay.aberto) {
   justify-content: space-between;
   gap: 15px;
 }
+
 
 .agendar-titulo {
   margin: 0;
@@ -2089,6 +2395,7 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.4;
 }
 
+
 .etapa-subtitulo {
   margin: 7px 0 0;
   font-family: "Montserrat", sans-serif;
@@ -2096,6 +2403,7 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.6;
   color: light-dark(#6c86a2, #b2c9e2);
 }
+
 
 .selecao-pill {
   padding: 10px 15px;
@@ -2109,9 +2417,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    ETAPA 1 - UBS
 ======================================== */
+
 
 .ubs-container {
   width: 100%;
@@ -2122,6 +2433,7 @@ body:has(.modal-overlay.aberto) {
   border: 1px solid light-dark(#dceafa, #285887);
 }
 
+
 .ubs-header-bar {
   display: flex;
   align-items: center;
@@ -2130,6 +2442,7 @@ body:has(.modal-overlay.aberto) {
   gap: 10px;
   margin-bottom: 20px;
 }
+
 
 .ubs-section-title {
   margin: 0;
@@ -2142,16 +2455,19 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#245b91, #e2f1ff);
 }
 
+
 .ubs-section-title i {
   color: #168cff;
   font-size: 17px;
 }
+
 
 .ubs-hint {
   font-family: "Montserrat", sans-serif;
   font-size: 11px;
   color: light-dark(#8199b2, #a4bfdc);
 }
+
 
 .ubs-grid {
   width: 100%;
@@ -2160,15 +2476,19 @@ body:has(.modal-overlay.aberto) {
   gap: 16px;
 }
 
+
 /* Cartões gerados pelo JS */
 .ubs-grid > * {
   min-width: 0;
 }
 
 
+
+
 /* ========================================
    ETAPA 2 - LAYOUT DE AGENDAMENTO
 ======================================== */
+
 
 .agendar-layout {
   width: 100%;
@@ -2178,6 +2498,7 @@ body:has(.modal-overlay.aberto) {
   align-items: start;
 }
 
+
 .agendar-left {
   min-width: 0;
   display: flex;
@@ -2186,9 +2507,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    DETALHES DA UBS
 ======================================== */
+
 
 .ubs-detalhe {
   width: 100%;
@@ -2201,9 +2525,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    CALENDÁRIO
 ======================================== */
+
 
 .calendario-box {
   width: 100%;
@@ -2215,6 +2542,7 @@ body:has(.modal-overlay.aberto) {
   border: 1px solid light-dark(#dceafa, #285887);
 }
 
+
 .cal-header {
   display: flex;
   align-items: center;
@@ -2223,6 +2551,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 17px;
 }
 
+
 .cal-header span {
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
@@ -2230,6 +2559,7 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#20578c, #ffffff);
   text-align: center;
 }
+
 
 .cal-header button {
   width: 30px;
@@ -2242,10 +2572,12 @@ body:has(.modal-overlay.aberto) {
   transition: .2s ease;
 }
 
+
 .cal-header button:hover {
   background: #168cff;
   color: white;
 }
+
 
 .cal-dias-semana,
 .cal-dias {
@@ -2255,9 +2587,11 @@ body:has(.modal-overlay.aberto) {
   text-align: center;
 }
 
+
 .cal-dias-semana {
   margin-bottom: 9px;
 }
+
 
 .cal-dias-semana span {
   font-family: "Montserrat", sans-serif;
@@ -2266,9 +2600,11 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#829bb5, #a9c3df);
 }
 
+
 .cal-dias {
   row-gap: 6px;
 }
+
 
 .cal-dias > * {
   min-width: 0;
@@ -2283,9 +2619,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    HORÁRIOS DISPONÍVEIS
 ======================================== */
+
 
 .horarios-card {
   width: 100%;
@@ -2296,9 +2635,11 @@ body:has(.modal-overlay.aberto) {
   border: 1px solid light-dark(#dceafa, #285887);
 }
 
+
 .horarios-header {
   margin-bottom: 17px;
 }
+
 
 .bloco-label {
   display: flex;
@@ -2310,10 +2651,12 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#245b91, #ffffff);
 }
 
+
 .bloco-label i {
   color: #168cff;
   font-size: 17px;
 }
+
 
 .horarios-lista {
   display: grid;
@@ -2321,9 +2664,11 @@ body:has(.modal-overlay.aberto) {
   gap: 10px;
 }
 
+
 .horarios-lista > * {
   min-width: 0;
 }
+
 
 .horarios-vazio {
   grid-column: 1 / -1;
@@ -2341,19 +2686,24 @@ body:has(.modal-overlay.aberto) {
   font-size: 12px;
 }
 
+
 .horarios-vazio i {
   font-size: 24px;
   color: #168cff;
 }
+
 
 .horarios-vazio p {
   margin: 0;
 }
 
 
+
+
 /* ========================================
    ETAPA 3 - CONFIRMAÇÃO
 ======================================== */
+
 
 .confirmacao-box {
   width: 100%;
@@ -2364,12 +2714,14 @@ body:has(.modal-overlay.aberto) {
   border: 1px solid light-dark(#dceafa, #285887);
 }
 
+
 .confirmacao-banner {
   display: flex;
   align-items: center;
   gap: 16px;
   margin-bottom: 25px;
 }
+
 
 .confirmacao-icone {
   width: 52px;
@@ -2384,6 +2736,7 @@ body:has(.modal-overlay.aberto) {
   font-size: 23px;
 }
 
+
 .confirmacao-banner h2 {
   margin: 0;
   font-family: "Montserrat", sans-serif;
@@ -2391,6 +2744,7 @@ body:has(.modal-overlay.aberto) {
   font-weight: 750;
   color: light-dark(#174d80, #ffffff);
 }
+
 
 .confirmacao-banner p {
   margin: 6px 0 0;
@@ -2400,12 +2754,14 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#7890a9, #b1c9e1);
 }
 
+
 .confirmacao-bottom {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 270px;
   gap: 22px;
   align-items: start;
 }
+
 
 .confirmacao-detalhes {
   min-width: 0;
@@ -2414,12 +2770,14 @@ body:has(.modal-overlay.aberto) {
   gap: 14px;
 }
 
+
 .proximos-passos {
   padding: 18px;
   border-radius: 16px;
   background: light-dark(#eaf4ff, #174773);
   border: 1px solid light-dark(#d7eaff, #285887);
 }
+
 
 .proximos-passos h4 {
   display: flex;
@@ -2432,10 +2790,12 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#245b91, #ffffff);
 }
 
+
 .proximos-passos h4 i {
   color: #168cff;
   font-size: 17px;
 }
+
 
 .proximos-passos ul {
   margin: 0;
@@ -2445,6 +2805,7 @@ body:has(.modal-overlay.aberto) {
   flex-direction: column;
   gap: 14px;
 }
+
 
 .proximos-passos li {
   display: flex;
@@ -2456,6 +2817,7 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#58738e, #c0d5e9);
 }
 
+
 .proximos-passos li i {
   flex-shrink: 0;
   margin-top: 2px;
@@ -2463,9 +2825,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    MENSAGEM DE ERRO
 ======================================== */
+
 
 .alerta-erro {
   width: 100%;
@@ -2480,9 +2845,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    BOTÕES DE NAVEGAÇÃO
 ======================================== */
+
 
 .step-actions {
   width: 100%;
@@ -2492,6 +2860,7 @@ body:has(.modal-overlay.aberto) {
   gap: 15px;
   margin-top: 5px;
 }
+
 
 .btn-voltar,
 .btn-confirmar {
@@ -2509,15 +2878,18 @@ body:has(.modal-overlay.aberto) {
   transition: .25s ease;
 }
 
+
 .btn-voltar {
   background: light-dark(#edf5ff, #173f69);
   border: 1px solid light-dark(#d4e5f7, #315b83);
   color: light-dark(#547795, #c2d8ed);
 }
 
+
 .btn-voltar:hover {
   background: light-dark(#dceeff, #205486);
 }
+
 
 .btn-confirmar {
   background: #168cff;
@@ -2525,53 +2897,67 @@ body:has(.modal-overlay.aberto) {
   color: white;
 }
 
+
 .btn-confirmar:hover:not(:disabled) {
   background: #0876df;
   transform: translateY(-2px);
   box-shadow: 0 5px 15px #168cff35;
 }
 
+
 .btn-confirmar:disabled {
   opacity: .45;
   cursor: not-allowed;
 }
+
 
 .btn-confirmar-final {
   background: #0878d5;
 }
 
 
+
+
 /* ========================================
    RESPONSIVIDADE
 ======================================== */
 
+
 @media (max-width: 900px) {
+
 
   .agendar-layout {
     grid-template-columns: minmax(0, 1fr) 280px;
   }
 
+
   .confirmacao-bottom {
     grid-template-columns: 1fr;
   }
 
+
 }
 
+
 @media (max-width: 650px) {
+
 
   .agendamento-wrapper {
     padding: 10px 12px 25px;
     gap: 22px;
   }
 
+
   .steps-header {
     max-width: 100%;
   }
+
 
   .step-tab {
     font-size: 9px;
     gap: 7px;
   }
+
 
   .step-number {
     width: 32px;
@@ -2580,116 +2966,145 @@ body:has(.modal-overlay.aberto) {
     border-width: 2px;
   }
 
+
   .steps-header::before,
   .steps-header::after {
     top: 15px;
     height: 3px;
   }
 
+
   .etapa-topo {
     align-items: flex-start;
     flex-direction: column;
   }
 
+
   .agendar-titulo {
     font-size: 18px;
   }
 
+
   .etapa-subtitulo {
     font-size: 11px;
   }
+
 
   .selecao-pill {
     font-size: 10px;
     padding: 8px 12px;
   }
 
+
   .ubs-container {
     padding: 15px;
   }
+
 
   .ubs-header-bar {
     align-items: flex-start;
     flex-direction: column;
   }
 
+
   .agendar-layout {
     grid-template-columns: 1fr;
   }
+
 
   .calendario-box {
     max-width: 100%;
     grid-row: 1;
   }
 
+
   .agendar-left {
     grid-row: 2;
   }
+
 
   .cal-dias {
     gap: 7px;
   }
 
+
   .cal-dias > * {
     min-height: 38px;
   }
+
 
   .confirmacao-box {
     padding: 17px;
   }
 
+
   .confirmacao-banner {
     align-items: flex-start;
   }
 
+
   .confirmacao-banner h2 {
     font-size: 16px;
   }
+
 
   .step-actions {
     flex-direction: column-reverse;
     align-items: stretch;
   }
 
+
   .step-actions button {
     width: 100%;
   }
 
+
 }
 
+
 @media (max-width: 380px) {
+
 
   .step-tab {
     font-size: 8px;
   }
+
 
   .step-number {
     width: 29px;
     height: 29px;
   }
 
+
   .cal-dias > * {
     min-height: 32px;
   }
+
 
   .horarios-lista {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+
 }
+
+
 
 
 .steps-header[data-progress="1"]::after {
   width: 0%;
 }
 
+
 .steps-header[data-progress="2"]::after {
   width: 25%;
 }
 
+
 .steps-header[data-progress="3"]::after {
   width: 50%;
 }
+
 
 .steps-header[data-progress="4"]::after {
   width: 75%;
@@ -2697,9 +3112,13 @@ body:has(.modal-overlay.aberto) {
 
 
 
+
+
+
 /* ========================================
    ELEMENTOS DINÂMICOS — UBS
 ======================================== */
+
 
 .ubs-card {
   min-width: 0;
@@ -2713,16 +3132,19 @@ body:has(.modal-overlay.aberto) {
   transition: .25s ease;
 }
 
+
 .ubs-card:hover {
   border-color: #168cff;
   transform: translateY(-2px);
 }
+
 
 .ubs-card.selecionada {
   border: 2px solid #168cff;
   background: light-dark(#edf7ff, #1a4d7d);
   box-shadow: 0 0 0 3px #168cff20;
 }
+
 
 .ubs-card-header {
   display: flex;
@@ -2731,12 +3153,14 @@ body:has(.modal-overlay.aberto) {
   gap: 8px;
 }
 
+
 .ubs-nome {
   font-family: "Montserrat", sans-serif;
   font-size: 13px;
   font-weight: 750;
   color: light-dark(#174d80, #ffffff);
 }
+
 
 .ubs-endereco {
   margin: 0;
@@ -2745,6 +3169,7 @@ body:has(.modal-overlay.aberto) {
   line-height: 1.6;
   color: light-dark(#7890a9, #b1c9e1);
 }
+
 
 .badge-proxima {
   flex-shrink: 0;
@@ -2757,11 +3182,13 @@ body:has(.modal-overlay.aberto) {
   font-weight: 750;
 }
 
+
 .ubs-actions {
   display: flex;
   gap: 8px;
   margin-top: auto;
 }
+
 
 .btn-mapa,
 .btn-confirmar-ubs {
@@ -2776,12 +3203,14 @@ body:has(.modal-overlay.aberto) {
   transition: .2s ease;
 }
 
+
 .btn-mapa {
   flex: 1;
   background: light-dark(#edf5ff, #1c4c79);
   border: 1px solid light-dark(#d4e5f7, #315b83);
   color: light-dark(#3976ac, #c2d8ed);
 }
+
 
 .btn-confirmar-ubs {
   flex: 1;
@@ -2790,15 +3219,19 @@ body:has(.modal-overlay.aberto) {
   color: white;
 }
 
+
 .btn-mapa:hover,
 .btn-confirmar-ubs:hover {
   filter: brightness(.95);
 }
 
 
+
+
 /* ========================================
    DETALHES DA UBS
 ======================================== */
+
 
 .ubs-foto {
   width: 100%;
@@ -2807,6 +3240,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 12px;
 }
 
+
 .ubs-info-titulo {
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
@@ -2814,6 +3248,7 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#174d80, #ffffff);
   margin-bottom: 12px;
 }
+
 
 .ubs-info-label,
 .detalhe-label {
@@ -2824,6 +3259,7 @@ body:has(.modal-overlay.aberto) {
   margin-bottom: 4px;
 }
 
+
 .ubs-info-val {
   font-family: "Montserrat", sans-serif;
   font-size: 12px;
@@ -2833,9 +3269,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    HORÁRIOS
 ======================================== */
+
 
 .btn-horario {
   min-height: 40px;
@@ -2850,10 +3289,12 @@ body:has(.modal-overlay.aberto) {
   transition: .2s ease;
 }
 
+
 .btn-horario:hover {
   border-color: #168cff;
   color: #168cff;
 }
+
 
 .btn-horario.selecionado {
   background: #168cff;
@@ -2862,9 +3303,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    CALENDÁRIO
 ======================================== */
+
 
 .cal-dia {
   cursor: pointer;
@@ -2873,20 +3317,24 @@ body:has(.modal-overlay.aberto) {
   transition: .2s ease;
 }
 
+
 .cal-dia:not(.passado):not(.vazio):hover {
   background: #168cff20;
   color: #168cff;
 }
+
 
 .cal-dia.hoje {
   border: 1px solid #168cff;
   color: #168cff;
 }
 
+
 .cal-dia.passado {
   opacity: .35;
   cursor: not-allowed;
 }
+
 
 .cal-dia.selecionado {
   background: #168cff;
@@ -2894,14 +3342,18 @@ body:has(.modal-overlay.aberto) {
   border: 1px solid #168cff;
 }
 
+
 .cal-dia.vazio {
   background: transparent;
 }
 
 
+
+
 /* ========================================
    DETALHES DA CONFIRMAÇÃO
 ======================================== */
+
 
 .detalhe-item {
   padding: 12px 14px;
@@ -2909,6 +3361,7 @@ body:has(.modal-overlay.aberto) {
   background: light-dark(#ffffff, #174773);
   border: 1px solid light-dark(#e0ecf8, #285887);
 }
+
 
 .detalhe-valor {
   font-family: "Montserrat", sans-serif;
@@ -2918,9 +3371,12 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    MENSAGEM DE SUCESSO
 ======================================== */
+
 
 .confirmacao-sucesso {
   padding: 20px;
@@ -2930,6 +3386,7 @@ body:has(.modal-overlay.aberto) {
   border: 1px solid light-dark(#bce8cc, #28765f);
 }
 
+
 .confirmacao-sucesso h2 {
   margin: 0 0 10px;
   font-family: "Montserrat", sans-serif;
@@ -2937,9 +3394,11 @@ body:has(.modal-overlay.aberto) {
   color: light-dark(#207448, #a8efc5);
 }
 
+
 .confirmacao-sucesso h2 i {
   color: #27ae60;
 }
+
 
 .confirmacao-sucesso p {
   margin: 0;
@@ -2950,606 +3409,101 @@ body:has(.modal-overlay.aberto) {
 }
 
 
+
+
 /* ========================================
    RESPONSIVIDADE DOS CARTÕES
 ======================================== */
+
 
 @media (max-width: 650px) {
   .ubs-grid {
     grid-template-columns: 1fr;
   }
 
+
   .ubs-actions {
     flex-wrap: wrap;
   }
 }
 
-/* modal*/
 
-/* ── MODAL ──────────────────────────────────────────── */
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(15, 79, 168, 0.45);
-  backdrop-filter: blur(3px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1000;
-}
+/* =====================================================
+   AJUSTES PARA O consultas.js
+   Cole no FINAL do consultas.css, DEPOIS de apagar o bloco
+   antigo (tudo que vem depois da linha  /* modal* ).
+   ===================================================== */
 
-.modal-box {
-  background: #c8ddf5;
-  border-radius: 24px;
-  padding: 40px 48px;
-  width: 560px;
-  max-width: 94vw;
-  text-align: center;
-  box-shadow: 0 20px 60px rgba(15,79,168,0.25);
-}
 
-.modal-titulo {
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--blue-dark);
-  margin-bottom: 10px;
-}
-.modal-titulo i { color: #f0a020; }
-
-.modal-subtitulo {
-  font-size: 14px;
-  color: var(--text-dark);
-  margin-bottom: 28px;
-  line-height: 1.5;
-}
-
-.membros-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px 20px;
-  margin-bottom: 32px;
-}
-
-.membro-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  cursor: pointer;
-}
-
-.membro-avatar {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background: #e8f0fa;
-  border: 3px solid transparent;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 28px;
-  color: var(--blue);
-  transition: border-color .15s, transform .15s;
-  overflow: hidden;
-}
-.membro-avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.membro-item.selecionado .membro-avatar {
-  border-color: var(--blue-dark);
-  transform: scale(1.06);
-}
-
-.membro-nome {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--blue-dark);
-  line-height: 1.2;
-  text-align: center;
-}
-.membro-sobrenome {
-  font-size: 11px;
-  color: var(--text-muted);
-  text-align: center;
-}
-
-.modal-actions {
-  display: flex;
-  justify-content: flex-end;
-  gap: 12px;
-}
-
-.btn-cancelar-modal {
-  background: transparent;
-  border: 2px solid var(--blue-dark);
-  color: var(--blue-dark);
-  padding: 10px 24px;
-  border-radius: 999px;
-  font-weight: 600;
-  font-size: 13px;
-  cursor: pointer;
-  transition: background .15s;
-}
-.btn-cancelar-modal:hover { background: rgba(15,79,168,0.08); }
-
-.btn-continuar-modal {
-  background: #0f1c2e;
-  color: #fff;
-  border: none;
-  padding: 10px 28px;
-  border-radius: 999px;
-  font-weight: 700;
-  font-size: 13px;
-  letter-spacing: 0.5px;
-  cursor: pointer;
-  transition: background .15s, opacity .15s;
-}
-.btn-continuar-modal:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-.btn-continuar-modal:not(:disabled):hover { background: #1a3a5c; }
-
-/* ── STEPS HEADER ───────────────────────────────────── */
-.steps-header {
-  display: flex;
-  align-items: center;
-  background: #eef5fd;
-  border-radius: 16px;
-  padding: 0;
-  margin-bottom: 20px;
-  overflow: hidden;
-}
-
-.step-tab {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 16px 12px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text-muted);
-  background: transparent;
-  cursor: default;
-  position: relative;
-  border-bottom: 3px solid transparent;
-  transition: color .2s, border-color .2s;
-}
-
-.step-tab i { font-size: 16px; }
-
-.step-tab.active {
-  color: var(--blue-dark);
-  border-bottom-color: var(--blue-dark);
-  background: #fff;
-}
-
-.step-num {
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--text-muted);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background .2s;
-}
-.step-tab.active .step-num { background: var(--blue-dark); }
-.step-tab.done .step-num { background: #3fb96a; }
-
-.step-divider {
-  width: 1px;
-  height: 40px;
-  background: var(--border);
-}
-
-/* ── UBS GRID ───────────────────────────────────────── */
-.ubs-container {
-  background: #1a3a5c;
-  border-radius: 16px;
-  overflow: hidden;
-}
-
-.ubs-section-title {
-  font-size: 16px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.4px;
-  color: #fff;
-  padding: 16px 24px;
-}
-
-.ubs-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  padding: 0 24px 24px;
-}
-
-.ubs-card {
-  background: #1f4b7a;
-  border: 2px solid transparent;
-  border-radius: 14px;
-  padding: 16px 18px;
-  cursor: pointer;
-  transition: border-color .15s, background .15s;
-  position: relative;
-}
-.ubs-card:hover { background: #255880; }
-.ubs-card.selecionada { border-color: #5ab4f0; background: #255880; }
-
-.ubs-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 6px;
-}
-
-.ubs-nome {
-  font-size: 14px;
-  font-weight: 700;
-  color: #fff;
-}
-
-.badge-proxima {
-  background: #5ab4f0;
-  color: #0f2d4a;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 3px 8px;
-  border-radius: 999px;
-  letter-spacing: 0.3px;
-}
-
-.ubs-endereco {
-  font-size: 12px;
-  color: #9bbfd9;
-  margin-bottom: 12px;
-  line-height: 1.4;
-}
-
-.ubs-distancia {
-  font-weight: 700;
-  color: #fff;
-}
-
-.ubs-actions {
-  display: flex;
-  gap: 8px;
-}
-
-.btn-mapa {
-  background: transparent;
-  border: 1px solid #5ab4f0;
-  color: #5ab4f0;
-  font-size: 11px;
-  font-weight: 600;
-  padding: 6px 12px;
-  border-radius: 8px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  transition: background .15s;
-}
-.btn-mapa:hover { background: rgba(90,180,240,0.12); }
-
-.btn-confirmar-ubs {
-  background: #5ab4f0;
-  border: none;
-  color: #0f2d4a;
-  font-size: 11px;
-  font-weight: 700;
-  padding: 6px 16px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: background .15s;
-}
-.btn-confirmar-ubs:hover { background: #79c6f5; }
-
-/* ── ETAPA 2: AGENDAR ───────────────────────────────── */
-.agendar-layout {
-  display: flex;
-  gap: 24px;
-  align-items: flex-start;
-}
-
-.agendar-left { flex: 1; }
-
-.agendar-titulo {
-  font-size: 18px;
-  font-weight: 700;
-  color: var(--blue-dark);
-  text-transform: uppercase;
-  letter-spacing: 0.3px;
-  margin-bottom: 20px;
-}
-
-.ubs-detalhe {
-  background: #eef5fd;
-  border-radius: 16px;
-  padding: 16px;
-  display: flex;
-  gap: 16px;
-  align-items: flex-start;
-  margin-bottom: 20px;
-}
-
-.ubs-foto {
-  width: 140px;
-  height: 100px;
-  border-radius: 10px;
-  object-fit: cover;
-  flex-shrink: 0;
-  background: #c5d8ef;
-}
-
-.ubs-info-titulo {
-  font-size: 15px;
-  font-weight: 700;
-  color: var(--blue);
-  margin-bottom: 8px;
-}
-
-.ubs-info-label {
-  font-size: 10px;
-  font-weight: 700;
-  color: var(--blue-dark);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  margin-bottom: 2px;
-}
-
-.ubs-info-val {
-  font-size: 12px;
-  color: var(--text-dark);
-  margin-bottom: 8px;
-  line-height: 1.4;
-}
-
-.horarios-lista {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.btn-horario {
-  background: #fff;
-  border: 2px solid var(--border);
-  color: var(--blue-dark);
-  font-size: 13px;
-  font-weight: 600;
-  padding: 8px 18px;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: border-color .15s, background .15s;
-}
-.btn-horario:hover { border-color: var(--blue); }
-.btn-horario.selecionado {
-  background: var(--blue-dark);
-  color: #fff;
-  border-color: var(--blue-dark);
-}
-
-/* ── CALENDÁRIO ─────────────────────────────────────── */
-.calendario-box {
-  width: 260px;
-  flex-shrink: 0;
-  background: #eef5fd;
-  border-radius: 16px;
-  padding: 16px;
-}
-
-.cal-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 12px;
-}
-
-.cal-header button {
-  background: none;
-  border: none;
-  color: var(--blue-dark);
-  cursor: pointer;
-  font-size: 14px;
-  padding: 4px 8px;
-  border-radius: 6px;
-  transition: background .15s;
-}
-.cal-header button:hover { background: var(--border); }
-
-#cal-mes-ano {
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--blue-dark);
-}
-
-.cal-dias-semana {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  text-align: center;
-  font-size: 9px;
-  font-weight: 700;
-  color: var(--text-muted);
-  letter-spacing: 0.3px;
-  margin-bottom: 6px;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--border);
-}
-
-.cal-dias {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 2px;
-}
-
-.cal-dia {
-  aspect-ratio: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 12px;
-  border-radius: 50%;
-  cursor: pointer;
-  color: var(--text-dark);
-  transition: background .12s, color .12s;
-}
-.cal-dia:hover:not(.vazio):not(.passado) { background: var(--blue-light); }
-.cal-dia.passado { color: var(--text-muted); cursor: default; }
-.cal-dia.vazio { cursor: default; }
-.cal-dia.hoje { font-weight: 700; color: var(--blue); }
-.cal-dia.selecionado {
-  background: var(--blue-dark);
-  color: #fff;
-  font-weight: 700;
-}
-
-/* ── STEP ACTIONS ───────────────────────────────────── */
-.step-actions {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-top: 24px;
-}
-
-.btn-voltar {
-  background: transparent;
-  border: 2px solid var(--blue-dark);
-  color: var(--blue-dark);
-  padding: 10px 20px;
-  border-radius: 10px;
-  font-weight: 600;
-  font-size: 13px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  transition: background .15s;
-}
-.btn-voltar:hover { background: var(--blue-light); }
-
-.btn-confirmar {
-  background: var(--blue-dark);
-  color: #fff;
-  border: none;
-  padding: 10px 28px;
-  border-radius: 10px;
-  font-weight: 700;
-  font-size: 13px;
-  cursor: pointer;
-  transition: background .15s, opacity .15s;
-}
-.btn-confirmar:disabled { opacity: 0.4; cursor: not-allowed; }
-.btn-confirmar:not(:disabled):hover { background: var(--blue); }
-
-/* ── ETAPA 3: CONFIRMAÇÃO ───────────────────────────── */
-.confirmacao-box { display: flex; flex-direction: column; gap: 20px; }
-
-.confirmacao-sucesso {
-  background: #c8ddf5;
-  border-radius: 16px;
-  padding: 28px;
-  text-align: center;
-}
-
-.confirmacao-sucesso h2 {
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--blue-dark);
-  margin-bottom: 10px;
-}
-.confirmacao-sucesso h2 i { color: #3fb96a; }
-
-.confirmacao-sucesso p {
-  font-size: 13px;
-  color: var(--text-dark);
-  line-height: 1.6;
-  max-width: 500px;
-  margin: 0 auto;
-}
-
-.confirmacao-bottom {
-  display: flex;
-  gap: 20px;
-  align-items: flex-start;
-}
-
-.confirmacao-detalhes {
-  flex: 1;
-  background: var(--blue-dark);
-  border-radius: 16px;
-  padding: 20px 24px;
-  color: #fff;
-}
-
-.confirmacao-detalhes h3 {
-  font-size: 15px;
-  font-weight: 700;
-  margin-bottom: 16px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.detalhe-item {
-  border-top: 1px solid rgba(255,255,255,0.15);
-  padding: 10px 0;
-}
-.detalhe-label {
-  font-size: 11px;
-  font-weight: 700;
-  color: rgba(255,255,255,0.6);
-  text-transform: uppercase;
-  letter-spacing: 0.4px;
-  margin-bottom: 3px;
-}
-.detalhe-valor {
-  font-size: 14px;
-  font-weight: 600;
-  color: #fff;
-}
-
-.proximos-passos {
-  width: 240px;
-  flex-shrink: 0;
-  background: #c8ddf5;
-  border-radius: 16px;
+/* Mensagens de carregando / vazio / erro (modal de membros e lista de UBS).
+   grid-column faz a mensagem ocupar a linha toda do grid. */
+.estado-msg {
+  grid-column: 1 / -1;
+  margin: 0;
   padding: 20px;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+  color: light-dark(#6c86a2, #b2c9e2);
 }
 
-.proximos-passos h4 {
-  font-size: 13px;
+
+.estado-msg.erro {
+  color: light-dark(#b52e3b, #ffc2c9);
+}
+
+
+.estado-msg a {
+  color: #168cff;
   font-weight: 700;
-  color: var(--blue-dark);
-  margin-bottom: 14px;
+}
+
+
+/* Ícone de pessoa no modal de membros (cabe dentro do círculo) */
+.membro-avatar i {
+  display: flex;
+}
+
+
+.membro-avatar svg {
+  width: 40px;
+  height: 40px;
+}
+
+
+/* Placeholder da foto da UBS (antes era inline, com cores fixas) */
+.ubs-foto--vazia {
   display: flex;
   align-items: center;
-  gap: 6px;
+  justify-content: center;
+  font-size: 34px;
+  color: light-dark(#5a7fa8, #9ccfff);
+  background: light-dark(#dcebfa, #1c4c79);
 }
 
-.proximos-passos ul {
-  list-style: none;
+
+/* Título "Detalhes da consulta" (o JS gera um <h3>) */
+.confirmacao-detalhes h3 {
+  margin: 0 0 2px;
   display: flex;
-  flex-direction: column;
-  gap: 10px;
+  align-items: center;
+  gap: 9px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 750;
+  color: light-dark(#245b91, #ffffff);
 }
 
-.proximos-passos li {
-  font-size: 12px;
-  color: var(--text-dark);
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  line-height: 1.4;
+
+.confirmacao-detalhes h3 i {
+  color: #168cff;
 }
 
-.proximos-passos li i { color: #3fb96a; margin-top: 1px; flex-shrink: 0; }
+
+/* Pílulas de resumo preenchidas (UBS escolhida / data e horário) */
+.selecao-pill.completa {
+  background: light-dark(#e3f6ea, #174b43);
+  color: light-dark(#207448, #a8efc5);
+}
+

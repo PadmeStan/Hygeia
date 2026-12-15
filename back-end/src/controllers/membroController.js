@@ -1,5 +1,22 @@
 ﻿const MembroModel = require('../models/membroModel');
 
+const apenasDigitos = (v) => (v ? String(v).replace(/\D/g, '') : '') || null;
+
+// Valida formato e duplicidade. Retorna { status, erro } ou null se estiver tudo certo.
+async function validarDocumentos({ cpf, sus, ignorarId = null }) {
+  if (cpf && cpf.length !== 11) return { status: 400, erro: 'CPF deve ter 11 dígitos.' };
+  if (sus && sus.length !== 15) return { status: 400, erro: 'Cartão do SUS deve ter 15 dígitos.' };
+
+  const campos = await MembroModel.findDuplicados({ cpf, sus, ignorarId });
+  if (campos.length) {
+    return {
+      status: 409,
+      erro: `${campos.join(' e ')} já cadastrado${campos.length > 1 ? 's' : ''} no sistema.`,
+    };
+  }
+  return null;
+}
+
 class MembroController {
 
   static async listar(req, res) {
@@ -21,14 +38,24 @@ class MembroController {
     }
   }
 
-  static async criar(req, res) {
+    static async criar(req, res) {
     try {
       const usuarioId = req.session.usuario.id;
-      const { nome, data_nascimento, genero, cpf, sus, tipo } = req.body;
+      const { nome, data_nascimento, genero, tipo } = req.body;
       if (!nome) return res.status(400).json({ erro: 'O nome e obrigatorio.' });
+
+      const cpf = apenasDigitos(req.body.cpf);
+      const sus = apenasDigitos(req.body.sus);
+
+      const problema = await validarDocumentos({ cpf, sus });
+      if (problema) return res.status(problema.status).json({ erro: problema.erro });
+
       const id = await MembroModel.create({ usuarioId, nome, data_nascimento, genero, cpf, sus, tipo });
       return res.status(201).json({ sucesso: true, id });
     } catch (err) {
+      if (err.code === 'ER_DUP_ENTRY') {
+        return res.status(409).json({ erro: 'CPF ou Cartão do SUS já cadastrado no sistema.' });
+      }
       console.error('[membros/criar]', err);
       return res.status(500).json({ erro: 'Erro ao adicionar membro.' });
     }
@@ -38,12 +65,22 @@ class MembroController {
     try {
       const usuarioId = req.session.usuario.id;
       const { id } = req.params;
-      const { nome, data_nascimento, genero, cpf, sus } = req.body;
+      const { nome, data_nascimento, genero } = req.body;
       if (!nome) return res.status(400).json({ erro: 'O nome e obrigatorio.' });
+
+      const cpf = apenasDigitos(req.body.cpf);
+      const sus = apenasDigitos(req.body.sus);
+
+      const problema = await validarDocumentos({ cpf, sus, ignorarId: id });
+      if (problema) return res.status(problema.status).json({ erro: problema.erro });
+
       const afetados = await MembroModel.update(id, usuarioId, { nome, data_nascimento, genero, cpf, sus });
       if (!afetados) return res.status(404).json({ erro: 'Membro nao encontrado.' });
       return res.status(200).json({ sucesso: true });
     } catch (err) {
+      if (err.code === 'ER_DUP_ENTRY') {
+        return res.status(409).json({ erro: 'CPF ou Cartão do SUS já cadastrado no sistema.' });
+      }
       console.error('[membros/atualizar]', err);
       return res.status(500).json({ erro: 'Erro ao atualizar membro.' });
     }
