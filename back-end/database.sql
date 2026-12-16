@@ -181,6 +181,11 @@ CREATE TABLE IF NOT EXISTS consultas (
   FOREIGN KEY (especialidade_id) REFERENCES especialidades(id)
 );
 
+/* alterações */
 ALTER TABLE membros_familia
   ADD UNIQUE KEY uq_membros_cpf (cpf),
   ADD UNIQUE KEY uq_membros_sus (sus);
+
+ALTER TABLE usuarios
+  ADD COLUMN foto MEDIUMBLOB NULL,
+  ADD COLUMN foto_atualizada_em DATETIME NULL;

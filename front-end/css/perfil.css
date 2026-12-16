@@ -263,6 +263,56 @@
   
 }
 
+/* ── MODO DE EDIÇÃO DO PERFIL ───────────────────────── */
+
+.perfil-box .perfil-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 10px;
+  border: 1.5px solid #168cff;
+  border-radius: 8px;
+  background: light-dark(#ffffff, #123b65);
+  color: light-dark(#174a83, #ffffff);
+  font: inherit;
+  outline: none;
+}
+
+.perfil-box .perfil-input:focus {
+  box-shadow: 0 0 0 3px #168cff33;
+}
+
+.perfil-box .perfil-input-nome {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/* CPF: não editável */
+.perfil-box .campo-bloqueado .valor {
+  opacity: 0.55;
+}
+
+.perfil-acoes-edicao {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+.btn-cancelar-edicao {
+  padding: 9px 20px;
+  border: 1.5px solid #168cff;
+  border-radius: 10px;
+  background: transparent;
+  color: #168cff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-cancelar-edicao:hover {
+  background: #168cff1a;
+}
+
 
 
 

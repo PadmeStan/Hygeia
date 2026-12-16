@@ -463,12 +463,16 @@ a{
     margin-left: 8px;
   }
 
-  .user-name span{
-    font-size: 12pt;
+    .user-name span {
+    display: block;                 /* ← permite cortar com "..." */
+    font-size: 10pt;                /* ← era 12pt */
     font-weight: 500;
     line-height: 1.2;
+    white-space: nowrap;            /* ← uma linha só */
+    overflow: hidden;               /* ← */
+    text-overflow: ellipsis;        /* ← */
     color: #004aad;
-    color: light-dark(#004aad,#9ccfff);
+    color: light-dark(#004aad, #9ccfff);
   }
   
  .user-row.active .user-name span{
@@ -476,10 +480,10 @@ a{
   }
 
 
-  .user-email{
-    font-size: 10pt;
+    .user-email {
+    font-size: 8pt;                 /* ← era 10pt */
     color: #bcf5ff;
-    color: light-dark(#bcf5ff,#55c1ff);
+    color: light-dark(#bcf5ff, #55c1ff);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;

@@ -611,3 +611,46 @@ document.addEventListener("DOMContentLoaded", () => {
   renderNotifications();
 
 });
+
+/*nome, e-mail e foto do usuário logado na sidebar*/
+
+document.addEventListener("DOMContentLoaded", async () => {
+  const nomeEl = document.querySelector(".sidebar .user-name span");
+  const emailEl = document.querySelector(".sidebar .user-email");
+  const avatarEl = document.querySelector(".sidebar .user-row .avatar");
+
+  if (!nomeEl && !emailEl && !avatarEl) return;
+
+  // Troca o ícone genérico pela foto (a página de perfil também usa esta função)
+  window.atualizarFotoSidebar = (versao) => {
+    if (!avatarEl || !versao) return;
+
+    const img = document.createElement("img");
+    img.src = `/api/perfil/foto?v=${versao}`;
+    img.alt = "";
+    img.style.borderRadius = "50%";
+
+    avatarEl.replaceChildren(img);
+  };
+
+  try {
+    const res = await fetch("/api/perfil");
+
+    if (res.status === 401) {
+      window.location.href = "/html/index2.html";
+      return;
+    }
+
+    if (!res.ok) return;
+
+    const u = await res.json();
+
+    if (nomeEl && u.nome) nomeEl.textContent = u.nome;
+    if (emailEl && u.email) emailEl.textContent = u.email;
+
+    window.atualizarFotoSidebar(u.foto_versao);
+
+  } catch (err) {
+    console.error("[sidebar] Erro ao carregar dados do usuário:", err);
+  }
+});
