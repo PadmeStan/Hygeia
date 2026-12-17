@@ -125,9 +125,9 @@ WHERE id = 2;
 
 
 UPDATE ubs SET
-  endereco     = 'Nova Vida, Paço do Lumiar - MA, 65130-000',
+  endereco     = 'Pindoba, Paço do Lumiar - MA, 65130-000',
   funcionamento = 'Seg a Sex, 07h–17h'
-WHERE id = 13; -- nova vida
+WHERE id = 3; 
 
 
 UPDATE ubs SET
@@ -189,3 +189,67 @@ ALTER TABLE membros_familia
 ALTER TABLE usuarios
   ADD COLUMN foto MEDIUMBLOB NULL,
   ADD COLUMN foto_atualizada_em DATETIME NULL;
+
+CREATE TABLE IF NOT EXISTS funcionarios (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  matricula CHAR(16) NOT NULL,
+  ubs_id INT NOT NULL,
+  senha VARCHAR(255) NOT NULL,
+  ativo TINYINT(1) NOT NULL DEFAULT 1,
+  criado_em TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_funcionarios_matricula (matricula),
+  UNIQUE KEY uq_funcionarios_ubs (ubs_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- Profissionais de cada UBS
+CREATE TABLE IF NOT EXISTS profissionais (
+  id               INT AUTO_INCREMENT PRIMARY KEY,
+  ubs_id           INT NOT NULL,
+  nome             VARCHAR(150) NOT NULL,
+  especialidade_id INT NOT NULL,
+  ativo            TINYINT(1) NOT NULL DEFAULT 1,
+  FOREIGN KEY (ubs_id)           REFERENCES ubs(id)           ON DELETE CASCADE,
+  FOREIGN KEY (especialidade_id) REFERENCES especialidades(id)
+);
+
+-- Profissionais de teste em todas as UBS (apague/edite depois)
+INSERT INTO profissionais (ubs_id, nome, especialidade_id)
+SELECT u.id, p.nome, p.esp
+FROM ubs u
+JOIN (
+  SELECT 'Dr. João Mendes' AS nome, 1 AS esp
+  UNION ALL SELECT 'Dra. Ana Costa', 8
+  UNION ALL SELECT 'Dra. Carla Souza', 5
+) p;
+
+-- Novos status, código do comprovante e profissional da consulta
+ALTER TABLE consultas
+  MODIFY status ENUM('em_processo','agendada','confirmada','pedido_cancelamento','cancelada','concluida')
+    NOT NULL DEFAULT 'em_processo',
+  ADD COLUMN codigo CHAR(4) NULL,
+  ADD COLUMN profissional_id INT NULL,
+  ADD CONSTRAINT fk_consultas_profissional
+    FOREIGN KEY (profissional_id) REFERENCES profissionais(id) ON DELETE SET NULL;
+
+-- Consultas antigas: "agendada" do paciente passa a ser "em_processo"
+UPDATE consultas SET status = 'em_processo' WHERE status = 'agendada';
+UPDATE consultas SET codigo = LPAD(FLOOR(1000 + RAND()*9000), 4, '0') WHERE codigo IS NULL;
+
+/*SET SQL_SAFE_UPDATES = 0;
+
+UPDATE consultas SET status = 'em_processo' WHERE status = 'agendada';
+UPDATE consultas SET codigo = LPAD(FLOOR(1000 + RAND()*9000), 4, '0') WHERE codigo IS NULL;
+
+SET SQL_SAFE_UPDATES = 1;*/
+
+-- alteração 2
+
+USE hygeia_db;
+
+SET SQL_SAFE_UPDATES = 0;
+UPDATE consultas SET status = 'agendada' WHERE status = 'confirmada';
+SET SQL_SAFE_UPDATES = 1;
+
+ALTER TABLE consultas
+  MODIFY status ENUM('em_processo','agendada','pedido_cancelamento','cancelada','concluida')
+    NOT NULL DEFAULT 'em_processo';

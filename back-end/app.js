@@ -7,6 +7,8 @@ const path = require('path');
 const authRoutes = require('./src/routes/authRoutes');
 const membroRoutes = require('./src/routes/membroRoutes');
 const consultaRoutes = require('./src/routes/consultaRoutes');
+const funcionarioAuthRoutes = require('./src/routes/funcionarioAuthRoutes');
+const ubsAgendamentoRoutes = require('./src/routes/ubsAgendamentoRoutes');
 
 const app = express();
 
@@ -33,6 +35,8 @@ app.use(
 app.use('/api', authRoutes);
 app.use('/api/membros', membroRoutes);
 app.use('/api/consultas', consultaRoutes);
+app.use('/api/funcionarios', funcionarioAuthRoutes);
+app.use('/api/ubs/agendamentos', ubsAgendamentoRoutes);
 
 const frontendPath = path.join(__dirname, '..', 'front-end');
 

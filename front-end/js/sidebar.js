@@ -612,9 +612,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
-/*nome, e-mail e foto do usuário logado na sidebar*/
+/*nome e foto (paciente) ou nome e cargo (funcionário) na sidebar*/
 
 document.addEventListener("DOMContentLoaded", async () => {
+  // Páginas da área do funcionário da UBS (login por matrícula).
+  // Se criar outra página de funcionário, acrescente o nome do arquivo aqui.
+  const PAGINAS_FUNCIONARIO = ["agendamentos.html"];
+  const LOGIN_PACIENTE = "/html/index2.html";
+  const LOGIN_FUNCIONARIO = "/html/ubsLogin.html"; // ajuste se o arquivo tiver outro nome
+
   const nomeEl = document.querySelector(".sidebar .user-name span");
   const emailEl = document.querySelector(".sidebar .user-email");
   const avatarEl = document.querySelector(".sidebar .user-row .avatar");
@@ -633,11 +639,17 @@ document.addEventListener("DOMContentLoaded", async () => {
     avatarEl.replaceChildren(img);
   };
 
+  const ehFuncionario = PAGINAS_FUNCIONARIO.some((pagina) =>
+    window.location.pathname.endsWith("/" + pagina)
+  );
+
   try {
-    const res = await fetch("/api/perfil");
+    const res = await fetch(
+      ehFuncionario ? "/api/funcionarios/me" : "/api/perfil"
+    );
 
     if (res.status === 401) {
-      window.location.href = "/html/index2.html";
+      window.location.href = ehFuncionario ? LOGIN_FUNCIONARIO : LOGIN_PACIENTE;
       return;
     }
 
@@ -646,9 +658,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     const u = await res.json();
 
     if (nomeEl && u.nome) nomeEl.textContent = u.nome;
-    if (emailEl && u.email) emailEl.textContent = u.email;
 
-    window.atualizarFotoSidebar(u.foto_versao);
+    if (ehFuncionario) {
+      // Funcionário não tem e-mail no cadastro: mostra o cargo no lugar
+      if (emailEl && u.cargo) emailEl.textContent = u.cargo;
+    } else {
+      if (emailEl && u.email) emailEl.textContent = u.email;
+      window.atualizarFotoSidebar(u.foto_versao);
+    }
 
   } catch (err) {
     console.error("[sidebar] Erro ao carregar dados do usuário:", err);

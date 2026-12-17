@@ -4,33 +4,30 @@ const MembroModel   = require('../models/membroModel');
 class ConsultaController {
 
   // GET /api/consultas/membros
-  // Retorna membros da família para o modal
   static async listarMembros(req, res) {
-  try {
-    const usuarioId = req.session.usuario.id;
+    try {
+      const usuarioId = req.session.usuario.id;
 
-    // Busca dados do próprio usuário
-    const db = require('../config/db');
-    const [rows] = await db.execute(
-      'SELECT id, nome FROM usuarios WHERE id = ?',
-      [usuarioId]
-    );
+      const db = require('../config/db');
+      const [rows] = await db.execute(
+        'SELECT id, nome FROM usuarios WHERE id = ?',
+        [usuarioId]
+      );
 
-    const titular = rows[0]
-      ? [{ id: `u_${rows[0].id}`, nome: rows[0].nome, tipo: 'Titular' }]
-      : [];
+      const titular = rows[0]
+        ? [{ id: `u_${rows[0].id}`, nome: rows[0].nome, tipo: 'Titular' }]
+        : [];
 
-    // Busca membros da família
-    const membros = await MembroModel.findByUsuario(usuarioId);
-    const familia = membros.map(m => ({ ...m, tipo: m.tipo || 'Membro' }));
+      const membros = await MembroModel.findByUsuario(usuarioId);
+      const familia = membros.map(m => ({ ...m, tipo: m.tipo || 'Membro' }));
 
-    return res.status(200).json([...titular, ...familia]);
+      return res.status(200).json([...titular, ...familia]);
 
-  } catch (err) {
-    console.error('[consultas/membros]', err);
-    return res.status(500).json({ erro: 'Erro ao buscar membros.' });
+    } catch (err) {
+      console.error('[consultas/membros]', err);
+      return res.status(500).json({ erro: 'Erro ao buscar membros.' });
+    }
   }
-}
 
   // GET /api/consultas/ubs?especialidade_id=1
   static async listarUbs(req, res) {
@@ -64,38 +61,38 @@ class ConsultaController {
 
   // POST /api/consultas
   static async agendar(req, res) {
-  try {
-    const usuarioId = req.session.usuario.id;
-    const { membro_id, ubs_id, especialidade_id, data, hora } = req.body;
+    try {
+      const usuarioId = req.session.usuario.id;
+      const { membro_id, ubs_id, especialidade_id, data, hora } = req.body;
 
-    if (!ubs_id || !especialidade_id || !data || !hora) {
-      return res.status(400).json({ erro: 'Preencha todos os campos obrigatórios.' });
+      if (!ubs_id || !especialidade_id || !data || !hora) {
+        return res.status(400).json({ erro: 'Preencha todos os campos obrigatórios.' });
+      }
+
+      // Se membro_id começa com 'u_' é o titular — salva como null
+      const membroIdFinal = (!membro_id || String(membro_id).startsWith('u_'))
+        ? null
+        : membro_id;
+
+      const id = await ConsultaModel.criar({
+        usuarioId,
+        membroId: membroIdFinal,
+        ubsId: ubs_id,
+        especialidadeId: especialidade_id,
+        data,
+        hora,
+      });
+
+      return res.status(201).json({ sucesso: true, id });
+
+    } catch (err) {
+      if (err.message === 'HORARIO_INDISPONIVEL') {
+        return res.status(409).json({ erro: 'Este horário não está mais disponível. Escolha outro.' });
+      }
+      console.error('[consultas/agendar]', err);
+      return res.status(500).json({ erro: 'Erro ao realizar agendamento.' });
     }
-
-    // Se membro_id começa com 'u_' é o titular — salva como null
-    const membroIdFinal = (!membro_id || String(membro_id).startsWith('u_'))
-      ? null
-      : membro_id;
-
-    const id = await ConsultaModel.criar({
-      usuarioId,
-      membroId: membroIdFinal,
-      ubsId: ubs_id,
-      especialidadeId: especialidade_id,
-      data,
-      hora,
-    });
-
-    return res.status(201).json({ sucesso: true, id });
-
-  } catch (err) {
-    if (err.message === 'HORARIO_INDISPONIVEL') {
-      return res.status(409).json({ erro: 'Este horário não está mais disponível. Escolha outro.' });
-    }
-    console.error('[consultas/agendar]', err);
-    return res.status(500).json({ erro: 'Erro ao realizar agendamento.' });
   }
-}
 
   // GET /api/consultas
   static async listar(req, res) {
@@ -114,11 +111,14 @@ class ConsultaController {
     try {
       const usuarioId = req.session.usuario.id;
       const { id } = req.params;
-      const afetados = await ConsultaModel.cancelar(id, usuarioId);
-      if (!afetados) {
-        return res.status(404).json({ erro: 'Consulta não encontrada ou já cancelada.' });
+
+      const novoStatus = await ConsultaModel.cancelar(id, usuarioId);
+
+      if (!novoStatus) {
+        return res.status(404).json({ erro: 'Consulta não encontrada ou não pode ser cancelada.' });
       }
-      return res.status(200).json({ sucesso: true });
+
+      return res.status(200).json({ sucesso: true, status: novoStatus });
     } catch (err) {
       console.error('[consultas/cancelar]', err);
       return res.status(500).json({ erro: 'Erro ao cancelar consulta.' });

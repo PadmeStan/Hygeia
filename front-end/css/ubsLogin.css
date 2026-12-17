@@ -1,0 +1,319 @@
+* {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: #f6faff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .containerPai {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3vw;
+    }
+
+    .formLogin {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 2.5px solid #004aad;
+      border-radius: 50px;
+      padding: 40px 55px;
+      gap: 14px;
+      background-color: #f6faff;
+      max-width: 760px;
+      width: 100%;
+    }
+
+    .formLogin h1 {
+      font-size: 28pt;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #252f76;
+      letter-spacing: 1px;
+    }
+
+    .formLogin h2 {
+      font-size: 13pt;
+      text-transform: uppercase;
+      font-weight: 400;
+      color: #1f7ed6;
+      margin-bottom: 6px;
+    }
+
+    /* AVATAR / Ícone de perfil */
+    .avatar {
+      width: 120px;
+      height: 120px;
+      background-color: transparent;
+      border: 2px solid #017bff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      margin: 4px 0;
+    }
+
+    .user-avatar-icon {
+      width: 106px;
+      height: 106px;
+      border-radius: 50%;
+      background-color: #017bff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .user-button {
+      position: absolute;
+      width: 38px;
+      height: 38px;
+      background-color: #f6faff;
+      transform: translate(42px, 42px);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .user-button-inner {
+      width: 30px;
+      height: 30px;
+      background-color: #38b6ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    form {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    form label.label {
+      font-size: 12pt;
+      font-weight: 600;
+      color: #38b6ff;
+      align-self: flex-start;
+      margin-top: 6px;
+    }
+
+    .input-container {
+      width: 100%;
+      height: 54px;
+      display: flex;
+      align-items: center;
+      border-radius: 12px;
+      border: 1.5px solid #004aad;
+      overflow: hidden;
+      transition: all 0.2s ease;
+      background: #ffffff;
+    }
+
+    .input-container:focus-within {
+      border-color: #007bff;
+      outline: 2px solid rgba(0, 123, 255, 0.3);
+      outline-offset: 2px;
+    }
+
+    .input-container.erro-borda {
+      border-color: #ff4d4d;
+    }
+
+    .input-container input {
+      border: none;
+      outline: none;
+      width: 100%;
+      height: 100%;
+      padding: 12px 18px;
+      background: transparent;
+      color: #004aad;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .input-container input::placeholder {
+      color: #3484b2;
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+
+    .input-icon {
+      padding-right: 16px;
+      display: flex;
+      align-items: center;
+      color: #004aad;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Leitura em tempo real da matrícula */
+    .preview-matricula {
+      width: 100%;
+      font-size: 12px;
+      font-weight: 600;
+      color: #1f7ed6;
+      text-align: left;
+      min-height: 18px;
+      padding-left: 4px;
+    }
+
+    .preview-matricula span {
+      color: #252f76;
+    }
+
+    .msg-erro {
+      width: 100%;
+      color: #ff4d4d;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: left;
+      display: none;
+      padding-left: 4px;
+    }
+
+    button.btn-entrar {
+      width: 230px;
+      height: 54px;
+      margin-top: 14px;
+      font-size: 15pt;
+      text-transform: uppercase;
+      border-radius: 50px;
+      border: none;
+      background-color: #017bff;
+      color: #ffffff;
+      outline: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    button.btn-entrar:hover {
+      background-color: #004aad;
+    }
+
+    button.btn-entrar:active {
+      transform: scale(0.98);
+    }
+
+    /* Quadro de usuários de teste */
+    .box-testes {
+      width: 100%;
+      margin-top: 18px;
+      padding: 18px 20px;
+      border: 1.5px dashed #1f7ed6;
+      border-radius: 20px;
+      background-color: #ffffff;
+      text-align: left;
+    }
+
+    .box-testes h3 {
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #252f76;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .grupo-titulo {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #1f7ed6;
+      margin: 12px 0 8px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #d9ebff;
+    }
+
+    .lista-usuarios {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .item-teste {
+      border: 1px solid #004aad;
+      border-radius: 10px;
+      padding: 8px 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      background: #f6faff;
+      text-align: left;
+      width: 100%;
+    }
+
+    .item-teste:hover {
+      background: #017bff;
+      border-color: #017bff;
+    }
+
+    .item-teste:hover strong,
+    .item-teste:hover small {
+      color: #ffffff;
+    }
+
+    .item-teste strong {
+      display: block;
+      font-size: 10.5px;
+      color: #252f76;
+      text-transform: uppercase;
+    }
+
+    .item-teste small {
+      display: block;
+      font-size: 10.5px;
+      color: #1f7ed6;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .nota-senha {
+      margin-top: 14px;
+      font-size: 11px;
+      color: #1f7ed6;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      .formLogin {
+        padding: 36px 20px;
+        border-radius: 32px;
+      }
+
+      .formLogin h1 {
+        font-size: 26px;
+      }
+
+      .formLogin h2 {
+        font-size: 13px;
+      }
+
+      .lista-usuarios {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .lista-usuarios {
+        grid-template-columns: 1fr;
+      }
+    }

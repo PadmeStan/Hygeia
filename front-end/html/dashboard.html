@@ -3,8 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="../js/sidebar.js"></script>
-  <script src="../js/dashboard.js"></script>
+  <script src="../js/sidebar.js" defer></script>
+  <script src="../js/dashboard.js" defer></script>
+  <script src="../js/consultasHome.js" defer></script>
+  <script src="../js/membrosHome.js" defer></script>
   <link rel="stylesheet" href="../css/sidebar.css">
  <link rel="stylesheet" href="../css/styleboard.css">
   <link rel="icon" href="../img/favicon/android-chrome-512x512.png" type="image/png">
@@ -463,223 +465,373 @@
     
   </header>
 
+
+
   <main>
 
-    <div class="main-item left">
-       <section class="hygeia-carousel-wrapper" aria-label="Campanhas de Saúde">
-    <div class="hygeia-carousel" id="hygeiaCarousel">
-      
-      <!-- Faixa de Slides -->
-      <div class="carousel-track" id="carouselTrack">
+  <div class="main-item left">
 
-        <!-- SLIDE 1: Azul Hygéia (Layout Fiel ao Original: Texto Esq / Ícone Dir) -->
-        <article class="campaign-card theme-blue">
-          <div class="decor-rings" aria-hidden="true"></div>
-          <div class="card-content">
-            <span class="card-kicker">ENCONTRE SEU ATENDIMENTO</span>
-            <h2 class="card-title">Saúde mais perto de você.</h2>
-            <p class="card-desc">Descubra as UBS próximas, encontre o atendimento que precisa e visualize como chegar até lá.</p>
-          </div>
-          <div class="card-visual">
-            <div class="icon-badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 21s-7-6.5-7-12a7 7 0 1 1 14 0c0 5.5-7 12-7 12z"/>
-                <circle cx="12" cy="9" r="3"/>
-                <path d="M12 7.5v3M10.5 9h3"/>
-              </svg>
-            </div>
-          </div>
-        </article>
+    <!-- 1. CARROSSEL DE CAMPANHAS -->
+    <section class="hygeia-carousel-wrapper" aria-label="Campanhas de Saúde">
+      <div class="hygeia-carousel" id="hygeiaCarousel">
 
-        <!-- SLIDE 2: Verde Esmeralda (Ordem Invertida: Ícone Esq / Texto Dir) -->
-        <article class="campaign-card theme-teal layout-reverse">
-          <div class="decor-rings" aria-hidden="true"></div>
-          <div class="card-content">
-            <span class="card-kicker">CAMPANHA NACIONAL • SETEMBRO</span>
-            <h2 class="card-title">Vacinação em dia, família protegida.</h2>
-            <p class="card-desc">Atualize a caderneta de vacinação contra Influenza e COVID-19 em qualquer posto da rede.</p>
-          </div>
-          <div class="card-visual">
-            <div class="icon-badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                <path d="M12 8v6M9 11h6"/>
-              </svg>
-            </div>
-          </div>
-        </article>
+        <div class="carousel-track" id="carouselTrack">
 
-        <!-- SLIDE 3: Azul Marinho (Hierarquia Invertida: Título no Topo / Sobretítulo na Base) -->
-        <article class="campaign-card theme-navy hierarchy-inverted">
-          <div class="decor-rings" aria-hidden="true"></div>
-          <div class="card-content">
-            <span class="card-kicker">PREVENÇÃO CARDIOVASCULAR</span>
-            <h2 class="card-title">Cuide do seu coração hoje.</h2>
-            <p class="card-desc">Aferição gratuita de pressão arterial e exames preventivos disponíveis nas UBS durante todo o mês.</p>
-          </div>
-          <div class="card-visual">
-            <div class="icon-badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/>
-                <path d="M6 12h3l1.5 -3l3 6l1.5 -3h3"/>
-              </svg>
+          <!-- SLIDE 1 -->
+          <article class="campaign-card theme-blue">
+            <div class="decor-rings" aria-hidden="true"></div>
+            <div class="card-content">
+              <span class="card-kicker">ENCONTRE SEU ATENDIMENTO</span>
+              <h2 class="card-title">Saúde mais perto de você.</h2>
+              <p class="card-desc">Descubra as UBS próximas, encontre o atendimento que precisa e visualize como chegar até lá.</p>
             </div>
-          </div>
-        </article>
+            <div class="card-visual">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-6.5-7-12a7 7 0 1 1 14 0c0 5.5-7 12-7 12z"/>
+                  <circle cx="12" cy="9" r="3"/>
+                  <path d="M12 7.5v3M10.5 9h3"/>
+                </svg>
+              </div>
+            </div>
+          </article>
 
-        <!-- SLIDE 4: Coral / Vermelho (Ícone Esq + Título no Topo / Sobretítulo na Base) -->
-        <article class="campaign-card theme-coral layout-reverse hierarchy-inverted">
-          <div class="decor-rings" aria-hidden="true"></div>
-          <div class="card-content">
-            <span class="card-kicker">DOE SANGUE • SALVE VIDAS</span>
-            <h2 class="card-title">Um gesto simples salva até 4 vidas.</h2>
-            <p class="card-desc">Os bancos de sangue precisam de você. Agende sua doação no hemocentro mais próximo pelo portal.</p>
-          </div>
-          <div class="card-visual">
-            <div class="icon-badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
-                <path d="M12 11v5M9.5 13.5h5"/>
-              </svg>
+          <!-- SLIDE 2 -->
+          <article class="campaign-card theme-teal layout-reverse">
+            <div class="decor-rings" aria-hidden="true"></div>
+            <div class="card-content">
+              <span class="card-kicker">CAMPANHA NACIONAL • SETEMBRO</span>
+              <h2 class="card-title">Vacinação em dia, família protegida.</h2>
+              <p class="card-desc">Atualize a caderneta de vacinação contra Influenza e COVID-19 em qualquer posto da rede.</p>
             </div>
-          </div>
-        </article>
+            <div class="card-visual">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M12 8v6M9 11h6"/>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <!-- SLIDE 3 -->
+          <article class="campaign-card theme-navy hierarchy-inverted">
+            <div class="decor-rings" aria-hidden="true"></div>
+            <div class="card-content">
+              <span class="card-kicker">PREVENÇÃO CARDIOVASCULAR</span>
+              <h2 class="card-title">Cuide do seu coração hoje.</h2>
+              <p class="card-desc">Aferição gratuita de pressão arterial e exames preventivos disponíveis nas UBS durante todo o mês.</p>
+            </div>
+            <div class="card-visual">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/>
+                  <path d="M6 12h3l1.5 -3l3 6l1.5 -3h3"/>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <!-- SLIDE 4 -->
+          <article class="campaign-card theme-coral layout-reverse hierarchy-inverted">
+            <div class="decor-rings" aria-hidden="true"></div>
+            <div class="card-content">
+              <span class="card-kicker">DOE SANGUE • SALVE VIDAS</span>
+              <h2 class="card-title">Um gesto simples salva até 4 vidas.</h2>
+              <p class="card-desc">Os bancos de sangue precisam de você. Agende sua doação no hemocentro mais próximo pelo portal.</p>
+            </div>
+            <div class="card-visual">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                  <path d="M12 11v5M9.5 13.5h5"/>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <button class="carousel-btn prev" id="btnPrev" aria-label="Slide anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+        </button>
+
+        <button class="carousel-btn next" id="btnNext" aria-label="Próximo slide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Selecionar campanha">
+          <button class="dot active" data-index="0" aria-label="Ir para slide 1"></button>
+          <button class="dot" data-index="1" aria-label="Ir para slide 2"></button>
+          <button class="dot" data-index="2" aria-label="Ir para slide 3"></button>
+          <button class="dot" data-index="3" aria-label="Ir para slide 4"></button>
+        </div>
 
       </div>
+    </section>
 
-      <!-- Botões de Navegação (Setas) -->
-      <button class="carousel-btn prev" id="btnPrev" aria-label="Slide anterior">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M19 12H5M12 19l-7-7 7-7"/>
-        </svg>
-      </button>
+    <!-- 2. GRID DE CARDS: MEMBROS | FALTA MARCAR | AVISOS -->
+    <section class="cards-grid" aria-label="Resumo rápido">
 
-      <button class="carousel-btn next" id="btnNext" aria-label="Próximo slide">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M5 12h14M12 5l7 7-7 7"/>
-        </svg>
-      </button>
+      <!-- MEMBROS -->
+      <article class="dash-card card-membros">
+        <div class="dash-card-header">
+          <h2>Membros</h2>
+          <button type="button" class="btn-add-circle" aria-label="Adicionar membro">+</button>
+        </div>
 
-      <!-- Marcadores (Dots) -->
-      <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Selecionar campanha">
-        <button class="dot active" data-index="0" aria-label="Ir para slide 1"></button>
-        <button class="dot" data-index="1" aria-label="Ir para slide 2"></button>
-        <button class="dot" data-index="2" aria-label="Ir para slide 3"></button>
-        <button class="dot" data-index="3" aria-label="Ir para slide 4"></button>
+        <div class="membros-scroll">
+          <div class="membros-grid">
+            <div class="membro-item">
+              <div class="membro-avatar">AJ</div>
+              <span class="membro-nome">Alex<br>Johnson</span>
+            </div>
+            <div class="membro-item">
+              <div class="membro-avatar">KJ</div>
+              <span class="membro-nome">Karol<br>Johnson</span>
+            </div>
+            <div class="membro-item">
+              <div class="membro-avatar">DT</div>
+              <span class="membro-nome">Daniel<br>Turner</span>
+            </div>
+            <div class="membro-item">
+              <div class="membro-avatar">SJ</div>
+              <span class="membro-nome">Sophia<br>Johnson</span>
+            </div>
+            <div class="membro-item">
+              <div class="membro-avatar">ST</div>
+              <span class="membro-nome">Stella<br>Johnson</span>
+            </div>
+            <div class="membro-item">
+              <div class="membro-avatar">JJ</div>
+              <span class="membro-nome">Joseph<br>Johnson</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- FALTA MARCAR -->
+      <article class="dash-card card-pendentes">
+        <div class="dash-card-header">
+          <h2>Falta Marcar</h2>
+          <button type="button" class="btn-add-circle" aria-label="Adicionar pendência">+</button>
+        </div>
+        <hr class="dash-divider">
+
+        <div class="pendentes-grupo">
+          <h3>Encaminhamentos</h3>
+          <ul class="pendentes-lista">
+            <li><span>ultrassonografia abdominal</span><button type="button" class="btn-more" aria-label="Mais opções">...</button></li>
+            <li><span>ultrassonografia abdominal</span><button type="button" class="btn-more" aria-label="Mais opções">...</button></li>
+            <li><span>ultrassonografia abdominal</span><button type="button" class="btn-more" aria-label="Mais opções">...</button></li>
+          </ul>
+        </div>
+
+        <hr class="dash-divider dashed">
+
+        <div class="pendentes-grupo">
+          <h3>Exames</h3>
+          <ul class="pendentes-lista">
+            <li><span>ressonância magnética</span><button type="button" class="btn-more" aria-label="Mais opções">...</button></li>
+            <li><span>ultrassonografia abdominal</span><button type="button" class="btn-more" aria-label="Mais opções">...</button></li>
+            <li><span>ultrassonografia transvaginal</span><button type="button" class="btn-more" aria-label="Mais opções">...</button></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- AVISOS -->
+      <article class="dash-card card-avisos">
+        <div class="dash-card-header">
+          <h2>Avisos</h2>
+          <span class="aviso-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M12 2 1 21h22L12 2zm0 5.5 6.9 11.5H5.1L12 7.5zM11 10v4h2v-4h-2zm0 6v2h2v-2h-2z"/>
+            </svg>
+          </span>
+        </div>
+        <hr class="dash-divider aviso-line">
+
+        <ol class="avisos-lista">
+          <li>
+            <span class="aviso-numero">1</span>
+            <p>Vacinas disponíveis nas UBS de Ribamar</p>
+          </li>
+          <li>
+            <span class="aviso-numero">2</span>
+            <p>Atendimentos da UBS do Pindaí foram transferidos para Ribamar.</p>
+          </li>
+        </ol>
+      </article>
+
+    </section>
+
+    <!-- 3. PAINEL DE CONSULTAS / DOCUMENTOS -->
+    <div class="documentos-painel ativo" id="painel-consultas">
+      <div class="painel-header">
+        <div>
+          <h2 class="dados-titulo" id="dados-titulo">Consultas marcadas</h2>
+          <p class="dados-contador" id="dados-contador">5 consulta(s) encontrada(s)</p>
+        </div>
+
+        <div class="painel-controles">
+          <button type="button" class="historico-btn" id="btn-ver-historico">
+            <i>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="21px" width="21px" fill="#fff"><path d="M12,21q-3.45,0-6.01-2.29Q3.43,16.43 3.05,13H5.1q0.35,2.6 2.31,4.3T12,19q2.93,0 4.96-2.04Q19,14.93 19,12q0-2.93-2.04-4.96T12,5Q10.28,5 8.78,5.8T6.25,8H9v2H3V4H5V6.35q1.28-1.6 3.11-2.47T12,3q1.88,0 3.51,0.71t2.85,1.93t1.93,2.85T21,12t-0.71,3.51t-1.93,2.85t-2.85,1.93T12,21Zm2.8-4.8L11,12.4V7h2v4.6l3.2,3.2l-1.4,1.4Z"/></svg>
+            </i>Ver histórico</button>
+        </div>
       </div>
 
+      <hr class="painel-divisor">
+
+      <div class="lista-documentos" id="lista-documentos">
+        <article class="doc-card" data-situacao="agendada">
+          <div class="doc-info">
+            <h4>Sophia Johnson da Silva Pereira</h4>
+            <p>Dermatologista • Data: 25/12 • Horário: 14:00 • <span class="situacao-texto agendada">Agendada</span></p>
+          </div>
+          <div class="doc-acoes">
+            <button type="button" class="btn-doc">Detalhar</button>
+            <button type="button" class="btn-doc primary">Ver PDF</button>
+            <button type="button" class="btn-doc">Baixar PDF</button>
+          </div>
+        </article>
+
+        <article class="doc-card" data-situacao="processo">
+          <div class="doc-info">
+            <h4>Stella Johnson Pereira</h4>
+            <p>Clínico geral • Data: 25/12 • Horário: 08:00 • <span class="situacao-texto processo">Em processo</span></p>
+          </div>
+          <div class="doc-acoes">
+            <button type="button" class="btn-doc">Detalhar</button>
+            <button type="button" class="btn-doc">Ver dados enviados</button>
+          </div>
+        </article>
+
+        <article class="doc-card" data-situacao="processo">
+          <div class="doc-info">
+            <h4>Joseph Johnson da Silva</h4>
+            <p>Dentista • Data: 25/12 • Horário: 14:00 • <span class="situacao-texto processo">Em processo</span></p>
+          </div>
+          <div class="doc-acoes">
+            <button type="button" class="btn-doc">Detalhar</button>
+            <button type="button" class="btn-doc">Ver dados enviados</button>
+          </div>
+        </article>
+
+        <article class="doc-card" data-situacao="cancelada">
+          <div class="doc-info">
+            <h4>Daniel Turner S. A. Rocha</h4>
+            <p>Pediatra • Data: 25/12 • Horário: 09:00 • <span class="situacao-texto cancelada">Cancelada</span></p>
+          </div>
+          <div class="doc-acoes">
+            <button type="button" class="btn-doc">Detalhar</button>
+            <button type="button" class="btn-doc primary">Remarcar</button>
+          </div>
+        </article>
+
+        <article class="doc-card" data-situacao="pendente">
+          <div class="doc-info">
+            <h4>Sophia Johnson da Silva Pereira</h4>
+            <p>Clínico geral • Data: -- • Horário: -- • <span class="situacao-texto pendente">Pendente</span></p>
+          </div>
+          <div class="doc-acoes">
+            <button type="button" class="btn-doc">Detalhar</button>
+            <button type="button" class="btn-doc primary">Concluir agendamento</button>
+          </div>
+        </article>
+      </div>
     </div>
-  </section>
-</div>
 
-    
-    
-<div class="main-item right">
+  </div><!-- fim .main-item.left -->
+
+  <!-- COLUNA DIREITA -->
+  <div class="main-item right">
     <aside class="right-column">
-      
+
+      <!-- 1. PRÓXIMA CONSULTA -->
       <div class="card-consulta">
         <h1>PRÓXIMA CONSULTA</h1>
         <hr class="line">
-        
+
         <div class="consulta-informacao">
-          <span class="medico-foto">
-            
-          </span>
-          
-          
+          <span class="medico-foto" aria-label="Foto da médica"></span>
           <div class="medico-info">
             <h2>DERMATOLOGISTA</h2>
             <h3>Dra. Sarah Meireles</h3>
-          </div>  
-            
-          
+            <span class="localizacao-container">
+              <i>
+                <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="16px" fill="currentColor">
+                  <path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 400Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Z"/>
+                </svg>
+              </i>
+              <p class="localizacao-consulta">UBS DO PINDAÍ - Pindaí, Paço do Lumiar - MA, 65060-000</p>
+            </span>
+          </div>
         </div>
 
-     <span class="localizacao-container">
-        <i>
-         <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M480-100q-101.38 0-165.69-29.08Q250-158.15 250-204.23q0-18.23 12.35-34.23 12.34-16 35.11-28.85 10.54-6.92 23-4.73 12.46 2.19 19.39 12.73 6.92 10.54 4.23 22.81-2.69 12.27-13.23 19.19-6.54 2.31-12.5 5.77-5.97 3.46-7.12 6.92 9.92 17.93 59.04 31.27Q419.38-160 480-160q60.62 0 109.73-13.35 49.12-13.34 59.04-31.27-1.15-3.46-7.12-6.92-5.96-3.46-12.5-5.77-10.54-6.92-13.23-19.19-2.69-12.27 4.23-22.81 6.93-10.54 19.39-12.73 12.46-2.19 23 4.73 22.77 12.85 35.11 28.85 12.35 16 12.35 34.23 0 46.08-64.31 75.15Q581.38-100 480-100Zm-21.69-141.27q-10.85-3.81-20.08-11.04-109.92-88.61-164.07-172.92Q220-509.54 220-590.92q0-66.77 23.58-117 23.58-50.23 60.88-84.12 37.31-33.88 83.66-50.92Q434.46-860 480-860q45.54 0 91.88 17.04 46.35 17.04 83.66 50.92 37.3 33.89 60.88 84.12 23.58 50.23 23.58 117 0 81.38-54.16 165.69-54.15 84.31-164.07 172.92-9.23 7.23-20.08 11.04-10.84 3.81-21.69 3.81-10.85 0-21.69-3.81ZM480-524.23q29.92 0 51.11-21 21.2-21 21.2-51.31 0-29.92-21.2-51.11-21.19-21.2-51.11-21.2-29.54 0-50.92 21.2-21.39 21.19-21.39 51.11 0 30.31 21.39 51.31 21.38 21 50.92 21Z"/></svg>
-        </i>
-       
-       <p class="localizacao-consulta">UBS DO PINDAÍ - Pindaí, Paço do Lumiar - MA, 65060-000</p>
-      </span>  
-        
+        <div class="consulta-meta">
+          <div class="meta-item">
+            <span>prioridade</span>
+            <strong>NORMAL</strong>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <span>Tipo de Consulta</span>
+            <strong>RETORNO</strong>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <span>Data e Horário</span>
+            <strong>25/12 às 14:00 h</strong>
+          </div>
+        </div>
       </div>
-      
-      
-    </aside>
 
-</div>
- 
-    
-    
-    
-    <!--  <div class="right-column">
-
-        <div class="card next-appointment">
-          <h3 class="section-title-inside">PRÓXIMA CONSULTA</h3>
-          <div class="doctor-info">
-            <div class="doctor-avatar">
-              <i class="fa-solid fa-user-doctor"></i>
-            </div>
-            <div class="doctor-details">
-              <h4>DERMATOLOGISTA</h4>
-              <p class="doctor-name">Dra. Sarah Meireles</p>
-              <p class="location"><i class="fa-solid fa-location-dot"></i> UBS DO PINDAÍ - Pindaí, Paço do Lumiar - MA, 65060-000</p>
-            </div>
+      <!-- 2. AGENDA -->
+      <div class="agenda-section">
+        <h2 class="right-section-title">AGENDA</h2>
+        <div class="calendar-card">
+          <div class="calendar-header">
+            <span class="month">FEVEREIRO</span>
+            <span class="year">2026</span>
           </div>
-
-          <div class="appointment-meta">
-            <div class="meta-item">
-              <span>prioridade</span>
-              <strong>NORMAL</strong>
-            </div>
-            <div class="meta-divider"></div>
-            <div class="meta-item">
-              <span>Tipo de Consulta</span>
-              <strong>RETORNO</strong>
-            </div>
-            <div class="meta-divider"></div>
-            <div class="meta-item">
-              <span>Data e Horário</span>
-              <strong>25/12 às 14:00 h</strong>
-            </div>
+          <hr class="calendar-line">
+          <div class="days-row">
+            <div class="day-item"><span>DOM</span><strong>15</strong></div>
+            <div class="day-item active"><span>SEG</span><strong>16</strong></div>
+            <div class="day-item"><span>TER</span><strong>17</strong></div>
+            <div class="day-item"><span>QUA</span><strong>18</strong></div>
+            <div class="day-item"><span>QUI</span><strong>19</strong></div>
+            <div class="day-item"><span>SEX</span><strong>20</strong></div>
+            <div class="day-item"><span>SÁB</span><strong>21</strong></div>
           </div>
         </div>
+      </div>
 
-        <div class="agenda-section">
-          <h3 class="section-title-outside">AGENDA</h3>
-          <div class="calendar-card">
-            <div class="calendar-header">
-              <span class="month">FERVEREIRO</span>
-              <span class="year">2026</span>
-            </div>
-            <div class="days-row">
-              <div class="day-item"><span>DOM</span><strong>15</strong></div>
-              <div class="day-item active"><span>SEG</span><strong>16</strong></div>
-              <div class="day-item"><span>TER</span><strong>17</strong></div>
-              <div class="day-item"><span>QUA</span><strong>18</strong></div>
-              <div class="day-item"><span>QUI</span><strong>19</strong></div>
-              <div class="day-item"><span>SEX</span><strong>20</strong></div>
-              <div class="day-item"><span>SÁB</span><strong>21</strong></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="map-section">
-          <h3 class="section-title-outside">UBS PRÓXIMAS</h3>
-          <div class="map-card">
+      <!-- 3. UBS PRÓXIMAS -->
+      <div class="ubs-section">
+        <div class="ubs-card">
+          <h2>UBS PRÓXIMAS</h2>
+          <hr class="ubs-line">
+          <div class="map-box">
+            <!-- Substitua por seu iframe do Google Maps / Leaflet -->
             <div class="map-placeholder">
-              <i class="fa-solid fa-map-location-dot"></i>
-              <span>[Mapa da Região]</span>
+              <span>Sua localização</span>
+              <small>Paço do Lumiar / São José de Ribamar</small>
             </div>
           </div>
         </div>
+      </div>
 
-      </div> 
+    </aside>
+  </div><!-- fim .main-item.right -->
 
-    </div>-->
-    
-  </main>
+</main>
+
 
 </div>
   

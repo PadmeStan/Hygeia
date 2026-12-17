@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/recepcao.css">
+  <link rel="stylesheet" href="../css/agendamentos.css">
+<link rel="stylesheet" href="../css/sidebar.css">
+  <script src="../js/recepcao.js" defer></script>
+  <script src="../js/agendamentos.js" defer></script>
+  <script src="../js/sidebar.js" defer></script>
+
+<!-- Favicon -->
+  <link rel="icon" href="img/favicon/android-chrome-512x512.png" type="image/png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Agendamentos - Hygéia</title>
+</head>
+<body>
+
+  <!-- Sidebar
+  <aside class="sidebar">
+
+    <div class="logo-row">
+      <div class="logo-slot">
+        <img src="IMG/HYGEIA-logo01.png" alt="Logo da empresa" class="logo-image">
+      </div>
+      <span class="logo-text">HYGÉIA</span>
+      <button class="collapse-btn" aria-label="Recolher menu">
+        <i aria-hidden="true">
+          <img src="IMG/HYGEIA_arrow-sidebar.png" alt="">
+        </i>
+      </button>
+    </div>
+
+    <hr class="line-row mini">
+
+    <div class="search-box">
+      <i>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#bbdeff"><path d="M781.69-136.92 530.46-388.16q-30 24.77-69 38.77-39 14-80.69 14-102.46 0-173.54-71.07-71.07-71.08-71.07-173.54t71.07-173.54q71.08-71.07 173.54-71.07t173.54 71.07q71.07 71.08 71.07 173.54 0 42.85-14.38 81.85-14.39 39-38.39 67.84l251.23 251.23-42.15 42.16ZM380.77-395.38q77.31 0 130.96-53.66 53.66-53.65 53.66-130.96t-53.66-130.96q-53.65-53.66-130.96-53.66t-130.96 53.66Q196.15-657.31 196.15-580t53.66 130.96q53.65 53.66 130.96 53.66Z"/></svg>
+      </i>
+      <input type="text" placeholder="Pesquisar...">
+    </div>
+
+    <hr class="line-row">
+
+    <ul class="nav-list">
+
+      <span class="nav-active-bg"></span>
+
+      <li class="nav-item" data-label="Dashboard">
+        <i class="icone-normal">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="23px" width="23px" fill="currentColor"><path d="M4.15,10.75q-0.38,0-0.64-0.26T3.25,9.85V4.15q0-0.38 0.26-0.64T4.15,3.25H9.85q0.38,0 0.64,0.26t0.26,0.64V9.85q0,0.38-0.26,0.64T9.85,10.75H4.15Zm0.6-6v4.5V4.75Zm9.4,6q-0.38,0-0.64-0.26T13.25,9.85V4.15q0-0.38 0.26-0.64t0.64-0.26h5.69q0.38,0 0.64,0.26t0.26,0.64V9.85q0,0.38-0.26,0.64t-0.64,0.26H14.15Zm0.6-6v4.5V4.75Zm-10.6,16q-0.38,0-0.64-0.26T3.25,19.85V14.15q0-0.38 0.26-0.64t0.64-0.26H9.85q0.38,0 0.64,0.26t0.26,0.64v5.69q0,0.38-0.26,0.64T9.85,20.75H4.15Zm0.6-6v4.5v-4.5Zm12.25,6q-0.32,0-0.53-0.22T16.25,20V17.75H13.98q-0.31,0-0.52-0.22T13.25,17t0.22-0.53T14,16.25h2.25V13.98q0-0.31 0.22-0.52T17,13.25t0.53,0.22T17.75,14v2.25h2.28q0.31,0 0.52,0.22T20.75,17t-0.22,0.53T20,17.75H17.75v2.28q0,0.31-0.22,0.52T17,20.75Zm-2.25-16v4.5h4.5V4.75h-4.5Zm-10,0v4.5h4.5V4.75H4.75Zm0,10v4.5h4.5v-4.5H4.75Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" height="24px" width="24px" fill="currentColor"><path d="M7.94,21.87q-0.61,0-1.03-0.41T6.5,20.42V7.94q0-0.61 0.41-1.03T7.94,6.5H20.42q0.61,0 1.03,0.41t0.41,1.03V20.42q0,0.61-0.41,1.03t-1.03,0.41H7.94Zm19.63,0q-0.61,0-1.03-0.41t-0.41-1.03V7.94q0-0.61 0.41-1.03T27.58,6.5H40.06q0.61,0 1.03,0.41T41.5,7.94V20.42q0,0.61-0.41,1.03t-1.03,0.41H27.58ZM7.94,41.5q-0.61,0-1.03-0.41T6.5,40.06V27.58q0-0.61 0.41-1.03t1.03-0.41H20.42q0.61,0 1.03,0.41t0.41,1.03V40.06q0,0.61-0.41,1.03T20.42,41.5H7.94Zm25.87,0q-0.48,0-0.8-0.33t-0.32-0.81V34.94H27.22q-0.45,0-0.77-0.33T26.13,33.8q0-0.47 0.33-0.8t0.81-0.33h5.42V27.22q0-0.45 0.33-0.77t0.82-0.32q0.47,0 0.8,0.33t0.33,0.81v5.4h5.45q0.45,0 0.77,0.34t0.32,0.82t-0.33,0.8t-0.81,0.32h-5.4v5.47q0,0.45-0.34,0.77T33.81,41.5Z"/></svg>
+        </i>
+        <a href="home.html">Dashboard</a>
+      </li>
+
+      <li class="nav-item active" data-label="Agendamentos">
+        <i class="icone-normal">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M200-607.69h560v-100q0-4.62-3.85-8.46-3.84-3.85-8.46-3.85H212.31q-4.62 0-8.46 3.85-3.85 3.84-3.85 8.46v100Zm0 0V-720v112.31ZM212.31-100Q182-100 161-121q-21-21-21-51.31v-535.38Q140-738 161-759q21-21 51.31-21h55.38v-53.85q0-13.15 8.81-21.96 8.81-8.8 21.96-8.8 13.16 0 21.96 8.8 8.81 8.81 8.81 21.96V-780h303.08v-54.61q0-12.77 8.61-21.39 8.62-8.61 21.39-8.61 12.77 0 21.38 8.61 8.62 8.62 8.62 21.39V-780h55.38Q778-780 799-759q21 21 21 51.31v188.54q0 12.77-8.62 21.38-8.61 8.62-21.38 8.62t-21.38-8.62q-8.62-8.61-8.62-21.38v-28.54H200v375.38q0 4.62 3.85 8.46 3.84 3.85 8.46 3.85H457q12.77 0 21.39 8.62Q487-142.77 487-130t-8.61 21.38Q469.77-100 457-100H212.31Zm387.92-12.54Q547.69-165.08 547.69-240q0-74.92 52.54-127.46Q652.77-420 727.69-420q74.93 0 127.46 52.54 52.54 52.54 52.54 127.46 0 74.92-52.54 127.46Q802.62-60 727.69-60q-74.92 0-127.46-52.54Zm145.16-134.69V-340q0-7.23-5.24-12.46-5.23-5.23-12.46-5.23t-12.46 5.23Q710-347.23 710-340v92.15q0 7.23 2.62 13.77 2.61 6.54 8.23 12.16l61 61q5.23 5.23 12.27 5.42 7.03.19 12.65-5.42 5.62-5.62 5.62-12.46 0-6.85-5.62-12.47l-61.38-61.38Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M212.31-100Q182-100 161-121q-21-21-21-51.31v-535.38Q140-738 161-759q21-21 51.31-21h55.38v-53.85q0-13.15 8.81-21.96 8.81-8.8 21.96-8.8 13.16 0 21.96 8.8 8.81 8.81 8.81 21.96V-780h303.08v-54.61q0-12.77 8.61-21.39 8.62-8.61 21.39-8.61 12.77 0 21.38 8.61 8.62 8.62 8.62 21.39V-780h55.38Q778-780 799-759q21 21 21 51.31v188.54q0 12.77-8.62 21.38-8.61 8.62-21.38 8.62t-21.38-8.62q-8.62-8.61-8.62-21.38v-28.54H200v375.38q0 4.62 3.85 8.46 3.84 3.85 8.46 3.85H457q12.77 0 21.39 8.62Q487-142.77 487-130t-8.61 21.38Q469.77-100 457-100H212.31Zm387.92-12.54Q547.69-165.08 547.69-240q0-74.92 52.54-127.46Q652.77-420 727.69-420q74.93 0 127.46 52.54 52.54 52.54 52.54 127.46 0 74.92-52.54 127.46Q802.62-60 727.69-60q-74.92 0-127.46-52.54Zm145.16-134.69V-340q0-7.23-5.24-12.46-5.23-5.23-12.46-5.23t-12.46 5.23Q710-347.23 710-340v92.15q0 7.23 2.62 13.77 2.61 6.54 8.23 12.16l61 61q5.23 5.23 12.27 5.42 7.03.19 12.65-5.42 5.62-5.62 5.62-12.46 0-6.85-5.62-12.47l-61.38-61.38Z"/></svg>
+        </i>
+        <a href="consulta.html">Agendamentos</a>
+      </li>
+
+      <li class="nav-item" data-label="Atendimento">
+        <i class="icone-normal">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor"><path d="M3.99,19.31q-0.63,0-1.08-0.44T2.47,17.79v-0.7q0-0.8 0.4-1.39t1.06-0.93q1.27-0.65 2.69-1.05t3.34-0.4q0.23,0 0.49,0.01t0.49,0.04q0.29,0.04 0.49,0.29t0.16,0.55q-0.04,0.26-0.23,0.45t-0.52,0.18q-0.17-0.01-0.41-0.01t-0.47,0q-1.78,0-3.11,0.4T4.63,16.1q-0.34,0.18-0.5,0.43T3.97,17.08v0.72h6.88q0.32,0 0.53,0.22t0.22,0.53t-0.22,0.53t-0.53,0.22H3.99Zm11.43-1.36l4.52-4.52q0.21-0.21 0.52-0.21T21,13.42t0.22,0.53T21,14.48l-4.94,4.94q-0.27,0.27-0.63,0.27t-0.63-0.27l-1.94-1.94q-0.21-0.21-0.21-0.52t0.21-0.53t0.53-0.22t0.53,0.22l1.52,1.52ZM7.5,10.67Q6.47,9.64 6.47,8.19T7.5,5.72T9.97,4.69t2.47,1.03t1.03,2.47t-1.03,2.47T9.97,11.69T7.5,10.67Zm2.53,7.13ZM11.38,9.6q0.59-0.59 0.59-1.41T11.38,6.78T9.97,6.19T8.56,6.78T7.97,8.19T8.56,9.6t1.41,0.59T11.38,9.6ZM9.97,8.19Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor"><path d="M7.5,10.67Q6.47,9.64 6.47,8.19T7.5,5.72T9.97,4.69t2.47,1.03t1.03,2.47t-1.03,2.47T9.97,11.69T7.5,10.67ZM3.99,19.31q-0.63,0-1.08-0.44T2.47,17.79v-0.7q0-0.8 0.4-1.39t1.06-0.93q1.27-0.65 2.69-1.05t3.34-0.4q0.32,0 0.61,0t0.57,0.04q0.45,0.04 0.59,0.47t-0.18,0.75l-0.6,0.6q-0.61,0.61-0.72,1.44T10.6,18.1q0.26,0.4 0.08,0.8t-0.63,0.4H3.99Zm11.43-1.36l4.52-4.52q0.21-0.21 0.52-0.21T21,13.42t0.22,0.53T21,14.48l-4.94,4.94q-0.27,0.27-0.63,0.27t-0.63-0.27l-1.94-1.94q-0.21-0.21-0.21-0.52t0.21-0.53t0.53-0.22t0.53,0.22l1.52,1.52Z"/></svg>
+        </i>
+        <a href="recepcao.html">Atendimento</a>
+      </li>
+
+      <li class="nav-item" data-label="Pacientes">
+        <i class="icone-normal">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M71.93-276.62q0-30.92 15.96-55.19 15.96-24.27 42.63-37.76 57.02-27.89 114.67-43.01 57.66-15.11 126.73-15.11 69.08 0 126.73 15.11 57.66 15.12 114.68 43.01 26.67 13.49 42.63 37.76 15.96 24.27 15.96 55.19v28.16q0 24.15-17.73 42.46-17.73 18.31-43.04 18.31H132.69q-25.3 0-43.03-17.73-17.73-17.74-17.73-43.04v-28.16Zm755.38 88.93h-90.85q7.54-13.77 11.5-29.31t3.96-31.46v-33.08q0-39.38-19.28-75.07-19.29-35.68-54.72-61.23 40.23 6 76.39 18.57 36.15 12.58 69 29.73 31 16.54 47.88 38.99 16.88 22.44 16.88 49.01v33.08q0 25.3-17.73 43.04-17.73 17.73-43.03 17.73ZM272.96-533.35q-41.03-41.03-41.03-98.96 0-57.92 41.03-98.96 41.04-41.04 98.96-41.04 57.93 0 98.96 41.04 41.04 41.04 41.04 98.96 0 57.93-41.04 98.96-41.03 41.04-98.96 41.04-57.92 0-98.96-41.04Zm403.22 0q-41.12 41.04-98.87 41.04-6.77 0-17.23-1.54-10.47-1.54-17.23-3.38 23.66-28.45 36.37-63.12 12.7-34.67 12.7-72 0-37.34-12.96-71.73-12.96-34.38-36.11-63.3 8.61-3.08 17.23-4 8.61-.93 17.23-.93 57.75 0 98.87 41.04 41.12 41.04 41.12 98.96 0 57.93-41.12 98.96ZM131.92-247.69h480v-28.93q0-12.53-6.27-22.3-6.26-9.77-19.88-17.08-49.38-25.46-101.69-38.58-52.31-13.11-112.16-13.11-59.84 0-112.15 13.11-52.31 13.12-101.69 38.58-13.62 7.31-19.89 17.08-6.27 9.77-6.27 22.3v28.93Zm296.5-328.12q23.5-23.5 23.5-56.5t-23.5-56.5q-23.5-23.5-56.5-23.5t-56.5 23.5q-23.5 23.5-23.5 56.5t23.5 56.5q23.5 23.5 56.5 23.5t56.5-23.5Zm-56.5 328.12Zm0-384.62Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M71.93-276.62q0-30.92 15.96-55.19 15.96-24.27 42.65-37.73 57-27.92 114.65-43.04 57.66-15.11 126.73-15.11 69.08 0 126.73 15.11 57.66 15.12 114.66 43.04 26.69 13.46 42.65 37.73 15.96 24.27 15.96 55.19v28.16q0 24.15-17.73 42.46-17.73 18.31-43.04 18.31H132.69q-25.3 0-43.03-17.73-17.73-17.74-17.73-43.04v-28.16Zm664.53 88.93q7.54-13.77 11.5-29.27t3.96-31.5v-33.08q0-39.38-19.3-75.07-19.31-35.7-54.7-61.23 40.23 6 76.39 18.57 36.15 12.58 69 29.73 31 16.54 47.88 38.92 16.88 22.39 16.88 49.08v33.08q0 25.3-17.73 43.04-17.73 17.73-43.03 17.73h-90.85Zm-463.5-345.66q-41.03-41.03-41.03-98.96 0-57.92 41.03-98.96 41.04-41.04 98.96-41.04 57.93 0 98.96 41.04 41.04 41.04 41.04 98.96 0 57.93-41.04 98.96-41.03 41.04-98.96 41.04-57.92 0-98.96-41.04Zm403.31 0q-41.04 41.04-98.96 41.04-6.77 0-17.23-1.54-10.47-1.54-17.23-3.38 23.53-28.54 36.3-63.12 12.77-34.57 12.77-71.96 0-37.38-12.96-71.77-12.96-34.38-36.11-63.3 8.61-3.08 17.23-4 8.61-.93 17.23-.93 57.92 0 98.96 41.04 41.03 41.04 41.03 98.96 0 57.93-41.03 98.96Z"/></svg>
+        </i>
+        <a href="membros.html">Pacientes</a>
+      </li>
+
+      <li class="nav-item" data-label="Comunicação">
+        <i class="icone-normal">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="21px" width="21px" fill="currentColor"><path d="M6.04,17.5l-2,2Q3.61,19.93 3.05,19.7T2.5,18.85V4.31q0-0.76 0.52-1.28T4.31,2.5H19.69q0.76,0 1.28,0.52T21.5,4.31V15.69q0,0.76-0.52,1.28T19.69,17.5H6.04ZM5.4,16H19.69q0.12,0 0.21-0.1T20,15.69V4.31q0-0.12-0.1-0.21T19.69,4H4.31Q4.19,4 4.1,4.1T4,4.31V17.38L5.4,16ZM4,16V4.31Q4,4.19 4,4.1T4,4T4,4.1T4,4.31V15.69q0,0.12 0,0.21T4,16Zm3-2.25h6q0.32,0 0.53-0.22T13.75,13t-0.22-0.53T13,12.25H7q-0.32,0-0.53,0.22T6.25,13t0.22,0.53T7,13.75Zm0-3H17q0.32,0 0.53-0.22T17.75,10T17.53,9.47T17,9.25H7q-0.32,0-0.53,0.22T6.25,10t0.22,0.53T7,10.75Zm0-3H17q0.32,0 0.53-0.22T17.75,7T17.53,6.47T17,6.25H7q-0.32,0-0.53,0.22T6.25,7T6.47,7.53T7,7.75Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="21px" width="21px" fill="currentColor"><path d="M6.04,17.5l-2,2q-0.43,0.43-0.98,0.19T2.5,18.85V4.31q0-0.76 0.52-1.28T4.31,2.5H19.69q0.76,0 1.28,0.52T21.5,4.31V15.69q0,0.76-0.52,1.28T19.69,17.5H6.04ZM7,13.75h6q0.32,0 0.53-0.22T13.75,13t-0.22-0.53T13,12.25H7q-0.32,0-0.53,0.22T6.25,13t0.22,0.53T7,13.75Zm0-3H17q0.32,0 0.53-0.22T17.75,10T17.53,9.47T17,9.25H7q-0.32,0-0.53,0.22T6.25,10t0.22,0.53T7,10.75Zm0-3H17q0.32,0 0.53-0.22T17.75,7T17.53,6.47T17,6.25H7q-0.32,0-0.53,0.22T6.25,7T6.47,7.53T7,7.75Z"/></svg>
+        </i>
+        <a href="membros.html">Comunicação</a>
+      </li>
+
+      <li class="nav-item" data-label="Relatórios">
+        <i class="icone-normal">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M132.31-144.62q-29.92 0-51.12-21.19Q60-187 60-216.92v-451.54q0-12.77 8.62-21.38 8.61-8.62 21.38-8.62t21.38 8.62q8.62 8.61 8.62 21.38v451.54q0 5.38 3.46 8.84t8.85 3.46H750q12.77 0 21.38 8.62 8.62 8.61 8.62 21.38t-8.62 21.39q-8.61 8.61-21.38 8.61H132.31Zm140-140q-29.93 0-51.12-21.19Q200-327 200-356.92v-430.77q0-29.92 21.19-51.12Q242.38-860 272.31-860h169.3q14.47 0 27.81 5.62 13.35 5.61 23.19 15.46L551.54-780h276.15q29.92 0 51.12 21.19Q900-737.61 900-707.69v350.77q0 29.92-21.19 51.11-21.2 21.19-51.12 21.19H272.31Zm0-59.99h555.38q5.39 0 8.85-3.47 3.46-3.46 3.46-8.84v-350.77q0-5.39-3.46-8.85t-8.85-3.46H527l-80-80H272.31q-5.39 0-8.85 3.46t-3.46 8.85v430.77q0 5.38 3.46 8.84 3.46 3.47 8.85 3.47Zm-12.31 0V-800v455.39Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M132.31-144.62q-29.83 0-51.07-21.24Q60-187.1 60-216.92v-451.54q0-12.75 8.63-21.38 8.63-8.62 21.38-8.62 12.76 0 21.37 8.62 8.62 8.63 8.62 21.38v451.54q0 5.38 3.46 8.84t8.85 3.46H750q12.75 0 21.37 8.63 8.63 8.63 8.63 21.39 0 12.75-8.63 21.37-8.62 8.61-21.37 8.61H132.31Zm140-140q-29.83 0-51.07-21.24Q200-327.1 200-356.92v-430.77q0-29.83 21.24-51.07Q242.48-860 272.31-860h169.3q14.64 0 27.9 5.62 13.26 5.61 23.1 15.46L551.54-780h276.15q29.83 0 51.07 21.24Q900-737.52 900-707.69v350.77q0 29.82-21.24 51.06-21.24 21.24-51.07 21.24H272.31Z"/></svg>
+        </i>
+        <a href="dados.html">Relatórios</a>
+      </li>
+
+      <hr class="line-row">
+
+      <li class="nav-item" data-label="Configurações">
+        <i class="icone-normal">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M435.69-100q-20.46 0-35.34-13.58-14.89-13.57-18.12-33.42l-9.77-74.85q-16.07-5.38-32.96-15.07-16.88-9.7-30.19-20.77L240-228.23q-18.85 8.31-37.88 1.61-19.04-6.69-29.58-24.3l-45.08-78.16q-10.54-17.61-6.07-37.27 4.46-19.65 20.46-32.42l59.92-45q-1.38-8.92-1.96-17.92-.58-9-.58-17.93 0-8.53.58-17.34t1.96-19.27l-59.92-45q-16-12.77-20.27-32.62-4.27-19.84 6.27-37.46l44.69-77q10.54-17.23 29.58-24.11 19.03-6.89 37.88 1.42l68.92 29.08q14.47-11.46 30.89-20.96t32.27-15.27L382.23-813q3.23-19.85 18.12-33.42Q415.23-860 435.69-860h88.62q20.46 0 35.34 13.58 14.89 13.57 18.12 33.42l9.77 75.23q18 6.54 32.57 15.27 14.58 8.73 29.43 20.58L720.39-731q18.84-8.31 37.88-1.42 19.04 6.88 29.57 24.11l44.7 77.39q10.54 17.61 6.07 37.27-4.46 19.65-20.46 32.42l-61.46 46.15q2.15 9.69 2.35 18.12.19 8.42.19 16.96 0 8.15-.39 16.58-.38 8.42-2.76 19.27l60.3 45.38q16 12.77 20.66 32.42 4.65 19.66-5.89 37.27l-45.31 77.77q-10.53 17.62-29.76 24.31-19.23 6.69-38.08-1.62l-68.46-29.46q-14.85 11.85-30.31 20.96-15.46 9.12-31.69 14.89L577.77-147q-3.23 19.85-18.12 33.42Q544.77-100 524.31-100h-88.62Zm4.31-60h78.62L533-267.15q30.62-8 55.96-22.73 25.35-14.74 48.89-37.89L737.23-286l39.39-68-86.77-65.38q5-15.54 6.8-30.47 1.81-14.92 1.81-30.15 0-15.62-1.81-30.15-1.8-14.54-6.8-29.7L777.38-606 738-674l-100.54 42.38q-20.08-21.46-48.11-37.92-28.04-16.46-56.73-23.31L520-800h-79.38l-13.24 106.77q-30.61 7.23-56.53 22.15-25.93 14.93-49.47 38.46L222-674l-39.38 68L269-541.62q-5 14.24-7 29.62t-2 32.38q0 15.62 2 30.62 2 15 6.62 29.62l-86 65.38L222-286l99-42q22.77 23.38 48.69 38.31 25.93 14.92 57.31 22.92L440-160Zm40.46-200q49.92 0 84.96-35.04 35.04-35.04 35.04-84.96 0-49.92-35.04-84.96Q530.38-600 480.46-600q-50.54 0-85.27 35.04T360.46-480q0 49.92 34.73 84.96Q429.92-360 480.46-360ZM480-480Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M435.69-100q-20.46 0-35.34-13.58-14.89-13.57-18.12-33.42l-9.77-74.85q-16.07-5.38-32.96-15.07-16.88-9.7-30.19-20.77L240-228.23q-18.85 8.31-37.88 1.61-19.04-6.69-29.58-24.3l-45.08-78.16q-10.54-17.61-6.07-37.27 4.46-19.65 20.46-32.42l59.92-45q-1.38-8.92-1.96-17.92-.58-9-.58-17.93 0-8.53.58-17.34t1.96-19.27l-59.92-45q-16-12.77-20.27-32.62-4.27-19.84 6.27-37.46l44.69-77q10.54-17.23 29.58-24.11 19.03-6.89 37.88 1.42l68.92 29.08q14.47-11.46 30.89-20.96t32.27-15.27L382.23-813q3.23-19.85 18.12-33.42Q415.23-860 435.69-860h88.62q20.46 0 35.34 13.58 14.89 13.57 18.12 33.42l9.77 75.23q18 6.54 32.57 15.27 14.58 8.73 29.43 20.58L720.39-731q18.84-8.31 37.88-1.42 19.04 6.88 29.57 24.11l44.7 77.39q10.54 17.61 6.07 37.27-4.46 19.65-20.46 32.42l-61.46 46.15q2.15 9.69 2.35 18.12.19 8.42.19 16.96 0 8.15-.39 16.58-.38 8.42-2.76 19.27l60.3 45.38q16 12.77 20.66 32.42 4.65 19.66-5.89 37.27l-45.31 77.77q-10.53 17.62-29.76 24.31-19.23 6.69-38.08-1.62l-68.46-29.46q-14.85 11.85-30.31 20.96-15.46 9.12-31.69 14.89L577.77-147q-3.23 19.85-18.12 33.42Q544.77-100 524.31-100h-88.62Zm44.77-260q49.92 0 84.96-35.04 35.04-35.04 35.04-84.96 0-49.92-35.04-84.96Q530.38-600 480.46-600q-50.54 0-85.27 35.04T360.46-480q0 49.92 34.73 84.96Q429.92-360 480.46-360Z"/></svg>
+        </i>
+        <a href="vacinas.html">Configurações</a>
+      </li>
+
+      <li class="nav-item" data-label="Ajuda">
+        <i class="icone-normal">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M508.5-267.21q11.81-11.83 11.81-28.97 0-17.13-11.83-28.94-11.83-11.8-28.96-11.8-17.13 0-28.94 11.83-11.81 11.83-11.81 28.96 0 17.13 11.83 28.94 11.83 11.8 28.96 11.8 17.13 0 28.94-11.82ZM480.07-100q-78.84 0-148.21-29.92t-120.68-81.21q-51.31-51.29-81.25-120.63Q100-401.1 100-479.93q0-78.84 29.92-148.21t81.21-120.68q51.29-51.31 120.63-81.25Q401.1-860 479.93-860q78.84 0 148.21 29.92t120.68 81.21q51.31 51.29 81.25 120.63Q860-558.9 860-480.07q0 78.84-29.92 148.21t-81.21 120.68q-51.29 51.31-120.63 81.25Q558.9-100 480.07-100Zm-.07-60q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Zm3.24-171.23q27.68 0 47.91 17.43 20.24 17.43 20.24 43.57 0 22-12.93 39.38-12.92 17.39-29.54 32.39-21.78 19.32-38.35 42.51-16.57 23.18-17.72 51.64-.39 10.93 7.69 18.31 8.08 7.38 18.84 7.38 11.54 0 19.54-7.69t10.23-18.84q4-20.62 17.04-36.73 13.04-16.12 28.25-30.65 21.87-21.32 38.17-46.48 16.31-25.17 16.31-56.14 0-47.54-37.46-78.12Q534-703.84 484-703.84q-35.69 0-67.31 15.8-31.61 15.81-49.23 46.12-5.46 9.31-3.5 19.59 1.95 10.29 10.55 15.62 10.95 6.09 22.49 3.48 11.54-2.62 19.61-13.15 12.16-15.77 29.43-25.31t37.2-9.54Z"/></svg>
+        </i>
+        <i class="icone-ativo">
+          <svg class="icone" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M508.5-267.21q11.81-11.83 11.81-28.97 0-17.13-11.83-28.94-11.83-11.8-28.96-11.8-17.13 0-28.94 11.83-11.81 11.83-11.81 28.96 0 17.13 11.83 28.94 11.83 11.8 28.96 11.8 17.13 0 28.94-11.82ZM480.07-100q-78.84 0-148.21-29.92t-120.68-81.21q-51.31-51.29-81.25-120.63Q100-401.1 100-479.93q0-78.84 29.92-148.21t81.21-120.68q51.29-51.31 120.63-81.25Q401.1-860 479.93-860q78.84 0 148.21 29.92t120.68 81.21q51.31 51.29 81.25 120.63Q860-558.9 860-480.07q0 78.84-29.92 148.21t-81.21 120.68q-51.29 51.31-120.63 81.25Q558.9-100 480.07-100Zm3.17-551.23q27.68 0 47.91 17.43 20.24 17.43 20.24 43.57 0 22-12.93 39.38-12.92 17.39-29.54 32.39-21.78 19.32-38.35 42.51-16.57 23.18-17.72 51.64-.39 10.93 7.69 18.31 8.08 7.38 18.84 7.38 11.54 0 19.54-7.69t10.23-18.84q4-20.62 17.04-36.73 13.04-16.12 28.25-30.65 21.87-21.32 38.17-46.48 16.31-25.17 16.31-56.14 0-47.54-37.46-78.12Q534-703.84 484-703.84q-35.69 0-67.31 15.8-31.61 15.81-49.23 46.12-5.46 9.31-3.5 19.59 1.95 10.29 10.55 15.62 10.95 6.09 22.49 3.48 11.54-2.62 19.61-13.15 12.16-15.77 29.43-25.31t37.2-9.54Z"/></svg>
+        </i>
+        <a href="ajuda.html">Ajuda</a>
+      </li>
+
+    </ul>
+
+    <div class="sidebar-bottom">
+
+      <hr class="line-row">
+
+      <div class="theme-toggle">
+        <span class="theme-active-bg"></span>
+        <button class="selected" aria-label="Tema claro" aria-pressed="true" data-label="Modo claro">
+          <i><img src="IMG/light-mode(sun)-icon001.png" alt=""></i>
+        </button>
+        <button aria-label="Tema escuro" aria-pressed="false" data-label="Modo Escuro">
+          <i><img src="IMG/dark_mode(moon)-icon001.png" alt=""></i>
+        </button>
+      </div>
+
+      <hr class="line-row">
+
+      <a class="user-row" href="usuario.html" data-label="perfil de usuario">
+        <span class="user-active-bg"></span>
+        <div class="avatar">
+          <i>
+            <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#fff"><path d="M383.48-531.32q-38.61-38.6-38.61-96.65 0-58.05 38.61-96.53 38.6-38.47 96.52-38.47 57.92 0 96.52 38.47 38.61 38.48 38.61 96.53 0 58.05-38.61 96.65-38.6 38.6-96.52 38.6-57.92 0-96.52-38.6ZM180-238.72v-29.23q0-31.28 16.71-55.58 16.7-24.29 43.8-37.34 61.88-28.41 121.07-42.74 59.19-14.34 118.42-14.34 59.23 0 118.22 14.54 58.98 14.54 120.86 42.54 27.51 13.05 44.21 37.34Q780-299.23 780-267.95v29.23q0 21.26-14.89 36.14-14.88 14.89-36.14 14.89H231.03q-21.26 0-36.14-14.89Q180-217.46 180-238.72Z"/></svg>
+          </i>
+        </div>
+        <div class="user-info">
+          <div class="user-name"><span>User Name</span></div>
+          <p class="user-email">Exemplodeemail@gmail.com</p>
+        </div>
+      </a>
+
+    </div>
+
+  </aside>
+ -->
+  <div class="header-and-main">
+
+    <header class="recepcao-header">
+      <!-- LADO ESQUERDO: Título + Badge + UBS -->
+      <div class="header-left-brand">
+        <div class="header-title-row">
+          <h1>AGENDAMENTOS</h1>
+          <span class="header-badge">SUS • ATENÇÃO PRIMÁRIA</span>
+        </div>
+        <p class="ubs-subtitle">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true">
+            <path d="M440-360h80v-120h120v-80H520v-120h-80v120H320v80h120v120ZM160-120v-480l320-240 320 240v480H160Zm80-80h480v-360L480-740 240-560v360Zm240-270Z"/>
+          </svg>
+          <span>UBS PINDAI — Paço do Lumiar <strong>(usuário:HYGEIA2026REC8A9)</strong></span>
+        </p>
+      </div>
+
+      <!-- LADO DIREITO: Mini-KPIs + Relógio + Guichê + Notificações -->
+      <div class="header-right-group">
+
+        <div class="header-kpi-strip" aria-label="Resumo operacional da unidade">
+          <div class="kpi-mini">
+            <strong id="kpi-agendados">4</strong>
+            <span>AGENDADOS</span>
+          </div>
+          <span class="kpi-divider"></span>
+          <div class="kpi-mini">
+            <strong id="kpi-fila" class="kpi-highlight">3</strong>
+            <span>NA FILA UBS</span>
+          </div>
+          <span class="kpi-divider"></span>
+          <div class="kpi-mini">
+            <strong id="kpi-turno">TARDE</strong>
+            <span>TURNO ATIVO</span>
+          </div>
+        </div>
+
+        <div class="header-controls">
+          <div class="clock-pill" title="Horário oficial sincronizado">
+            <span class="pulse-dot"></span>
+            <span id="live-date">Carregando data...</span>
+            <span class="clock-sep">|</span>
+            <strong id="live-clock">--:--:--</strong>
+          </div>
+
+          <div class="guiche-switcher" role="group" aria-label="Seleção de Guichê">
+            <button type="button" id="btn-guiche-1" class="guiche-btn active" onclick="selecionarGuiche('Guichê 01')">
+              Guichê 01
+            </button>
+            <button type="button" id="btn-guiche-2" class="guiche-btn" onclick="selecionarGuiche('Guichê 02')">
+              Guichê 02
+            </button>
+          </div>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              id="notificationButton"
+              class="action-icon"
+              aria-label="Notificações"
+              aria-expanded="false"
+              aria-controls="notificationPanel"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor">
+                <path d="M160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v28q80 20 130 84.5T720-560v280h80v80H160Zm320-300Zm0 420q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80ZM320-280h320v-280q0-66-47-113t-113-47q-66 0-113 47t-47 113v280Z"/>
+              </svg>
+              <span class="notification-dot"></span>
+            </button>
+
+            <div id="notificationPanel" class="notification-panel" aria-hidden="true">
+              <div class="notification-header">
+                <h3>Notificações</h3>
+                <button type="button" id="markAllRead">Marcar todas como lidas</button>
+              </div>
+
+              <div class="notification-controls">
+                <div class="notification-tabs" role="tablist">
+                  <button type="button" class="notification-tab active" data-tab="all" aria-selected="true">
+                    Todas <span id="allCount">0</span>
+                  </button>
+                  <button type="button" class="notification-tab" data-tab="unread" aria-selected="false">
+                    Não lidas <span id="unreadCount">0</span>
+                  </button>
+                </div>
+
+                <select id="notificationFilter" class="notification-filter" aria-label="Filtrar por setor">
+                  <option value="all">Todos setores</option>
+                  <option value="consultas">Consultas</option>
+                  <option value="vacinas">Vacinas</option>
+                  <option value="pacientes">Pacientes</option>
+                  <option value="ubs">UBS</option>
+                  <option value="sistema">Sistema</option>
+                </select>
+              </div>
+
+              <div id="notificationList" class="notification-list">
+                <div class="notification-item unread" data-read="false" data-category="consultas">
+                  <div class="notification-icon consultas">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -960 960 960" fill="currentColor">
+                      <path d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Z"/>
+                    </svg>
+                  </div>
+                  <div class="notification-content">
+                    <strong>Nova Solicitação</strong>
+                    <p>Pedro Almeida solicitou consulta ginecológica.</p>
+                    <small>Agora mesmo</small>
+                  </div>
+                  <span class="unread-indicator"></span>
+                </div>
+              </div>
+
+              <div id="notificationEmpty" class="notification-empty" hidden>
+                <strong>Nenhuma notificação</strong>
+                <p>Você está em dia com os avisos da unidade.</p>
+              </div>
+
+              <div class="notification-footer">
+                <button type="button" id="clearNotifications">Limpar notificações</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- Cabeçalho da Página -->
+        <div class="page-header">
+          <div>
+            <h2>Painel de Agendamentos</h2>
+            <p class="subtitle">Gerencie a agenda semanal, responda solicitações, emita o comprovante PDF com código de 4 dígitos e avise mudanças via WhatsApp (48h).</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="btnNovoAgendamento">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <line x1="12" y1="5" x2="12" y2="19" />
+              <line x1="5" y1="12" x2="19" y2="12" />
+            </svg>
+            Novo agendamento
+          </button>
+        </div>
+
+        <!-- Cards de Resumo (KPIs) -->
+        <section class="kpi-grid">
+          <article class="card kpi-card">
+            <div class="kpi-icon blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="3" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+                <polyline points="9 15 11 17 15 13" />
+              </svg>
+            </div>
+            <div>
+              <span class="kpi-label">Consultas na agenda</span>
+              <strong class="kpi-value" id="kpiTotal">4</strong>
+              <span class="kpi-sub">Na semana atual</span>
+            </div>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-icon orange">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 22h14" />
+                <path d="M5 2h14" />
+                <path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" />
+                <path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" />
+              </svg>
+            </div>
+            <div>
+              <span class="kpi-label">Em processo</span>
+              <strong class="kpi-value" id="kpiProcesso">1</strong>
+              <span class="kpi-sub">Aguardando retorno da UBS</span>
+            </div>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+            <div>
+              <span class="kpi-label">Confirmadas</span>
+              <strong class="kpi-value" id="kpiConfirmadas">1</strong>
+              <span class="kpi-sub">Comprovante PDF liberado</span>
+            </div>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-icon red">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <line x1="5.6" y1="5.6" x2="18.4" y2="18.4" />
+              </svg>
+            </div>
+            <div>
+              <span class="kpi-label">Cancelamentos</span>
+              <strong class="kpi-value" id="kpiCancelamentos">1</strong>
+              <span class="kpi-sub">Solicitados ou concluídos</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Agenda da Semana -->
+        <section class="card agenda-section">
+          <div class="section-header">
+            <div class="section-title-group">
+              <div class="title-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="3" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                  <polyline points="9 15 11 17 15 13" />
+                </svg>
+              </div>
+              <div>
+                <h2>Agenda da semana</h2>
+                <p>Consulte os horários por dia e profissional responsável. Emita o comprovante PDF ou avise mudanças no WhatsApp (48h).</p>
+              </div>
+            </div>
+            <div class="date-controls">
+              <button type="button" class="btn-pill" id="btnHoje">Hoje</button>
+              <button type="button" class="btn-circle" id="btnPrevDay" title="Dia anterior" aria-label="Dia anterior">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <button type="button" class="btn-circle" id="btnNextDay" title="Próximo dia" aria-label="Próximo dia">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Barra de Filtros -->
+          <div class="filter-bar">
+            <div class="search-input-wrap">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input type="text" id="filtroTexto" placeholder="Buscar paciente, CPF ou médico..." />
+            </div>
+            <select id="filtroMedico" class="select-control">
+              <option value="">Todos os médicos</option>
+              <option value="Dr. João Mendes">Dr. João Mendes</option>
+              <option value="Dra. Ana Costa">Dra. Ana Costa</option>
+              <option value="Dra. Carla Souza">Dra. Carla Souza</option>
+            </select>
+            <select id="filtroDia" class="select-control">
+              <option value="">Todos os dias</option>
+              <option value="24/11/2026">24/11/2026</option>
+              <option value="25/11/2026">25/11/2026</option>
+            </select>
+          </div>
+
+          <!-- Tabela da Agenda -->
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>DATA / HORÁRIO</th>
+                  <th>PACIENTE</th>
+                  <th>PROFISSIONAL</th>
+                  <th>ESPECIALIDADE</th>
+                  <th>CÓDIGO</th>
+                  <th>STATUS</th>
+                  <th class="text-right">AÇÕES</th>
+                </tr>
+              </thead>
+              <tbody id="tabelaAgendaBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Solicitações de agendamento (Largura Total) -->
+        <section class="card">
+          <div class="section-header compact">
+            <div class="section-title-group">
+              <div class="title-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <line x1="7" y1="9" x2="17" y2="9" />
+                  <line x1="7" y1="13" x2="17" y2="13" />
+                  <line x1="7" y1="17" x2="13" y2="17" />
+                </svg>
+              </div>
+              <div>
+                <h2>Solicitações de agendamento</h2>
+                <p>Acompanhe o andamento dos pedidos enviados pelos pacientes e retorne com a confirmação ou cancelamento.</p>
+              </div>
+            </div>
+            <span class="counter-pill" id="badgeSolicitacoes">3 solicitações</span>
+          </div>
+
+          <div class="filter-tabs" id="tabsSolicitacoes">
+            <button type="button" class="tab-btn active" data-status="Todas">Todas</button>
+            <button type="button" class="tab-btn" data-status="Em processo">Em processo</button>
+            <button type="button" class="tab-btn" data-status="Agendada">Agendadas</button>
+            <button type="button" class="tab-btn" data-status="Pedido de cancelamento">Pedido de cancelamento</button>
+            <button type="button" class="tab-btn" data-status="Cancelada">Canceladas</button>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>PACIENTE</th>
+                  <th>PROCEDIMENTO</th>
+                  <th>DATA DO PEDIDO</th>
+                  <th>STATUS</th>
+                  <th class="text-right">AÇÕES</th>
+                </tr>
+              </thead>
+              <tbody id="tabelaSolicitacoesBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Modal Dinâmico (Novo Agendamento / Edição / Comprovante PDF) -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modalTitle">Novo Agendamento</h3>
+        <button type="button" class="btn-close" id="btnFecharModal" aria-label="Fechar">&times;</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Notificação Toast -->
+  <div class="toast" id="toast"></div>
+
+</body>
+</html>
