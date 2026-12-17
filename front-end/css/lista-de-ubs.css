@@ -1,0 +1,469 @@
+.card-container{
+  width: 1200px;
+  height: 360px;
+  background-color: #004aad;
+  margin: 0 auto;
+  margin-block: 50px;
+  border: 5px solid #2e88ff;
+  border-radius: 32px;
+  padding: 71px 100px 100px 122px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  position: relative;
+  /**/
+  
+  &::before{
+    content: ' ';
+    inset: 0;
+    width: inherit;
+    height: inherit;
+    position: absolute;
+    transform: translate( 15px , 15px);
+    z-index: -2;
+    background-color: #2e88ff;
+    border-radius: inherit;
+  }
+  
+     h1{
+     font-size: 42pt;
+     color: #fff;
+     font-weight: 700;
+     text-transform: uppercase;
+   }
+   
+   h2{
+     font-size: 27pt;
+     color: #7cf6ff;
+     font-weight: 500;
+     text-transform: uppercase;
+   }
+  
+  .Arrow-icon-space{
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background-color: #eef6ff;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    .seta-icone{
+      content:" ";
+      width: 155px;
+      height: 155px;
+      border-radius: 50%;
+      border: none;
+      background-color: #70b6f6;
+      animation: translateIcon 1s ease-in-out infinite alternate;
+    }
+  }
+  
+  }
+
+
+@keyframes translateIcon{
+  from{
+    transform: translateY(0);
+  }
+  
+  to{
+    transform: translateY(8%);
+  }
+}
+
+
+
+/*.carrosel-automatico{
+  margin: 10% auto;
+  width: 100%;
+  overflow-x: auto;
+  background: #168cff;
+  display: flex;
+
+  &::-webkit-scrollbar{
+    display: none;
+  }
+
+  .grupo{
+    display: flex;
+    align-items: center;
+    gap: 2.5em;
+    animation: spin 9s infinite linear;
+
+    img{
+      width: 5em;
+      height: 5em;
+      object-fit: contain;
+      filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .15));
+      transition: transform .3s ease;
+    }
+
+    img:hover{
+      transform: scale(1.1);
+    }
+  }
+
+  .nome-projeto{
+    color: #fff;
+    font-size: 1.3em;
+    font-weight: 700;
+    letter-spacing: 3px;
+    white-space: nowrap;
+  }
+
+  .ponto{
+    width: 9px;
+    height: 9px;
+
+    flex-shrink: 0;
+
+    background: #303030;
+
+    border-radius: 50%;
+  }
+}
+
+
+@keyframes spin{
+
+  from{
+    translate: 0;
+  }
+
+  to{
+    translate: -100%;
+  }
+
+}*/
+
+.sobre-ubs-container{
+  margin-top: 8%;
+  width: 100vw;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  
+  .line-row-ubs{
+    width: 120vw;
+    display: flex;
+    img{
+      width: 40%;
+      height: auto;
+    }
+  }
+  
+  .sobre-ubs-card{
+    width: 100%;
+    height: 562px;
+    background-color: #3d9cff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+      .sobre-ubs-informacao{
+        width: 1240px;
+        height: 450px;
+        display: flex;
+        border: 5px solid #044db0;
+        border-radius: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        
+      }
+    
+    img{
+      width: 275px;
+    }
+    
+    p{
+      width: 615px;
+      height: 250px;
+      font-size: 16pt;
+      color: #c9e3ff;
+      text-transform: uppercase;
+    }
+    
+  }
+  
+}
+
+
+.ubs-lista-container{
+  margin-block: 12%;
+  width: 1300px;
+  height: auto;
+  border-radius: 70px;
+  background-color: #004AAD;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  .title{
+    width: 712px;
+    height: 120px;
+    background-color: #2696FF;
+    color: #fff;
+    border-radius: 100px;
+    font-size: 32pt;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transform: translateY(-32%);
+    
+    &::before{
+      content: " ";
+      position: absolute;
+      inset: 0;
+      height: 112px;
+      background: transparent;
+      border: 5px solid #74F1FA;
+      border-radius: inherit;
+      transform: translate(-16px,-16px);
+    }
+  }
+  
+  .lista-de-ubs{
+    width: 100%;
+    padding-top: 62px;
+    padding-bottom: 74px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    .ubs-lista {
+      width: 90%;
+      display: grid;
+      grid-template-columns: auto auto;
+      justify-content: space-around;
+      column-gap: 32px;
+      row-gap: 6px;
+      li {
+        overflow-wrap: break-word;
+        font-size: 16pt;
+        color: #5EE7FF;
+        text-transform: uppercase;
+      }
+    }
+      
+  }
+  
+  
+}
+
+
+@media (max-width: 1365px){
+
+  .card-container{
+    width: 87.85vw;
+    height: 26.35vw;
+    border-width: .37vw;
+    border-radius: 2.34vw;
+    padding: 5.20vw 8vw 8vw 8.93vw;
+
+    h1{
+      font-size: 4vw;
+    }
+
+    h2{
+      font-size: 2.6vw;
+    }
+
+    .Arrow-icon-space{
+      width: 13.91vw;
+      height: 13.91vw;
+      border-radius: 50%;
+
+      .seta-icone{
+        width: 11.35vw;
+        height: 11.35vw;
+      }
+    }
+  }
+
+
+  .sobre-ubs-container{
+    gap: 3.29vw;
+
+    .sobre-ubs-card{
+      height: 41.14vw;
+
+      .sobre-ubs-informacao{
+        width: 90.78vw;
+        height: 32.94vw;
+        border-width: .37vw;
+        border-radius: 1.83vw;
+      }
+
+      img{
+        width: 20.13vw;
+      }
+
+      p{
+        width: 46vw;
+        height: 18vw;
+        font-size: 1.61vw;
+      }
+    }
+  }
+
+
+  .ubs-lista-container{
+    width: 95vw;
+    border-radius: 5.12vw;
+
+    .title{
+      width: 52.12vw;
+      height: 8.79vw;
+      border-radius: 7.32vw;
+      font-size: 3.2vw;
+
+      &::before{
+        height: 8.20vw;
+        border-width: .37vw;
+        transform: translate(-1.17vw,-1.17vw);
+      }
+    }
+
+    .lista-de-ubs{
+      padding-top: 4.54vw;
+      padding-bottom: 5.42vw;
+
+      .ubs-lista{
+        column-gap: 2.34vw;
+        row-gap: .44vw;
+
+        li{
+          font-size: 1.7vw;
+        }
+      }
+    }
+  }
+
+}
+
+
+@media (max-width: 700px){
+
+  .card-container{
+    width: 82vw;
+    height: 55vw;
+    border-width: .8vw;
+    border-radius: 5vw;
+    padding: 8vw 6vw;
+
+    h1{
+      font-size: 6vw;
+    }
+
+    h2{
+      font-size: 3.8vw;
+    }
+
+    .Arrow-icon-space{
+      width: 21vw;
+      height: 21vw;
+      bottom: -22%;
+
+      .seta-icone{
+        width: 18vw;
+        height: 18vw;
+      }
+    }
+  }
+
+
+  .sobre-ubs-container{
+    margin-top: 18vw;
+    gap: 8vw;
+
+    .line-row-ubs{
+      width: 180vw;
+
+      img{
+        width: 70%;
+      }
+    }
+
+    .sobre-ubs-card{
+      height: auto;
+      min-height: 100vw;
+      padding: 8vw 0;
+
+      .sobre-ubs-informacao{
+        width: 82vw;
+        height: auto;
+        min-height: 85vw;
+        border-width: .7vw;
+        border-radius: 4vw;
+        padding: 8vw 5vw;
+        flex-direction: column;
+        gap: 7vw;
+      }
+
+      img{
+        width: 35vw;
+      }
+
+      p{
+        width: 100%;
+        height: auto;
+        font-size: 3.5vw;
+        text-align: center;
+      }
+    }
+  }
+
+
+  .ubs-lista-container{
+    width: 90vw;
+    border-radius: 8vw;
+    margin-top: 18vw;
+
+    .title{
+      width: 65vw;
+      height: 12vw;
+      border-radius: 10vw;
+      font-size: 4vw;
+
+      &::before{
+        height: 10vw;
+        border-width: .5vw;
+        transform: translate(-1.5vw,-1.5vw);
+      }
+    }
+
+    .lista-de-ubs{
+      padding-top: 7vw;
+      padding-bottom: 9vw;
+
+      .ubs-lista{
+        width: 82%;
+        grid-template-columns: 1fr;
+        justify-content: initial;
+        column-gap: 0;
+        row-gap: 3vw;
+
+        li{
+          font-size: 3.5vw;
+        }
+      }
+    }
+  }
+
+}
+
+
+
+
+
+

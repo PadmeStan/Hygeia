@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="IMG/favicon/android-chrome-512x512.png" type="image/png">
+    <link rel="stylesheet" href="CSS/">
+    <link rel="stylesheet" href="CSS/header-footer.css">
+  <script src="JS/script.js" defer></script>
+  <script src="JS/homepage.js"></script>
+  <script src="JS/pesquisa-ubs.js"></script>
+  <script src="JS/ubs-dados.js"></script>
+  <script src="JS/especialidades.js" defer></script>
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+<style>
+
+
+/*====== SEÇÃO ESPECIALIDADES ======*/
+
+.especialidades-secao {
+  width: 100%;
+  padding: 80px 0;
+  background-color: #eef6ff;
+  font-family: 'Montserrat', sans-serif;
+  color: #1a4277;
+}
+
+.especialidades-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/*====== INTRODUÇÃO ======*/
+
+.especialidades-intro {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  margin-bottom: 65px;
+}
+
+.especialidades-etiqueta {
+  color: #168cff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.especialidades-intro h1 {
+  color: #044f97;
+  font-size: 42px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.especialidades-intro p {
+  max-width: 650px;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.especialidades-busca {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 15px;
+}
+
+.especialidades-busca input {
+  width: 100%;
+  height: 55px;
+  padding: 0 25px;
+  border: 2px solid #9bcdff;
+  border-radius: 30px;
+  outline: none;
+  background-color: #ffffff;
+  color: #1a4277;
+  font-family: inherit;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.especialidades-busca input:focus {
+  border-color: #168cff;
+  box-shadow: 0 0 0 4px #168cff20;
+}
+
+/*====== NAVEGAÇÃO ======*/
+
+.especialidades-navegacao {
+  width: 100%;
+  margin-bottom: 60px;
+}
+
+.especialidades-titulo {
+  margin-bottom: 30px;
+}
+
+.especialidades-titulo h2 {
+  color: #044f97;
+  font-size: 30px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.especialidades-titulo p {
+  font-size: 15px;
+  margin: 0;
+}
+
+/*====== GRID ======*/
+
+.especialidades-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.especialidade-card {
+  min-height: 130px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  border: 2px solid #9bcdff;
+  border-radius: 25px;
+  background-color: #ffffff;
+  color: #1a4277;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.especialidade-card:hover {
+  border-color: #168cff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #168cff20;
+}
+
+.especialidade-card.ativo {
+  background-color: #168cff;
+  border-color: #044f97;
+  color: #ffffff;
+  box-shadow: 0 8px 20px #168cff30;
+}
+
+.especialidade-card-titulo {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.especialidade-card-descricao {
+  font-size: 12px;
+  line-height: 1.5;
+  opacity: 0.8;
+}
+
+.especialidade-card.ativo
+.especialidade-card-descricao {
+  opacity: 1;
+}
+
+/*====== CONTEÚDO DA ESPECIALIDADE ======*/
+
+.especialidade-conteudo {
+  width: 100%;
+  padding: 45px;
+  background-color: #ffffff;
+  border-radius: 40px;
+  border: 1px solid #ceeeff;
+  box-shadow: 0 10px 35px #044f9710;
+  animation: especialidadeEntrada 0.4s ease;
+}
+
+@keyframes especialidadeEntrada {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*====== BANNER ======*/
+
+.especialidade-banner {
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 35px;
+  background-color: #168cff;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.especialidade-banner-texto {
+  flex: 1;
+}
+
+.especialidade-banner-texto span {
+  color: #ceeeff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.especialidade-banner-texto h2 {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 600;
+  margin: 15px 0;
+}
+
+.especialidade-banner-texto p {
+  max-width: 500px;
+  color: #eefcff;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.especialidade-banner-imagem {
+  width: 260px;
+  height: 220px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.especialidade-banner-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/*====== DESCRIÇÃO ======*/
+
+.especialidade-descricao {
+  margin: 45px 0;
+}
+
+.especialidade-descricao h3 {
+  color: #044f97;
+  font-size: 26px;
+  margin: 0 0 18px;
+}
+
+.especialidade-descricao p {
+  color: #1a4277;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/*====== INFORMAÇÕES ======*/
+
+.especialidade-informacoes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.especialidade-info-card {
+  padding: 25px;
+  background-color: #eef6ff;
+  border-radius: 25px;
+  border: 1px solid #ceeeff;
+}
+
+.especialidade-info-titulo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.especialidade-numero {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: #168cff;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.especialidade-info-titulo h3 {
+  color: #044f97;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.especialidade-info-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.especialidade-info-card li {
+  color: #1a4277;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/*====== AVISO ======*/
+
+.especialidade-aviso {
+  margin-top: 30px;
+  padding: 20px 25px;
+  background-color: #eefcff;
+  border-left: 5px solid #168cff;
+  border-radius: 12px;
+}
+
+.especialidade-aviso p {
+  color: #1a4277;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/*====== CTA ======*/
+
+.especialidade-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 40px;
+  padding: 30px;
+  background-color: #044f97;
+  border-radius: 25px;
+}
+
+.especialidade-cta h3 {
+  color: #ffffff;
+  font-size: 23px;
+  margin: 0 0 10px;
+}
+
+.especialidade-cta p {
+  color: #ceeeff;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.especialidade-botao {
+  min-width: 210px;
+  min-height: 55px;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  background-color: #168cff;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.especialidade-botao:hover {
+  background-color: #ffffff;
+  color: #044f97;
+}
+
+/*====== RESPONSIVIDADE ======*/
+
+@media (max-width: 1100px) {
+  .especialidades-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .especialidade-informacoes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .especialidade-info-card:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .especialidades-secao {
+    padding: 50px 0;
+  }
+
+  .especialidades-container {
+    width: 92%;
+  }
+
+  .especialidades-intro {
+    gap: 15px;
+    margin-bottom: 45px;
+  }
+
+  .especialidades-intro h1 {
+    font-size: 30px;
+  }
+
+  .especialidades-intro p {
+    font-size: 14px;
+  }
+
+  .especialidades-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .especialidade-card {
+    min-height: 105px;
+    padding: 15px;
+    border-radius: 18px;
+  }
+
+  .especialidade-card-titulo {
+    font-size: 14px;
+  }
+
+  .especialidade-card-descricao {
+    font-size: 11px;
+  }
+
+  .especialidade-conteudo {
+    padding: 20px;
+    border-radius: 25px;
+  }
+
+  .especialidade-banner {
+    min-height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+    gap: 15px;
+  }
+
+  .especialidade-banner-texto h2 {
+    font-size: 28px;
+  }
+
+  .especialidade-banner-texto p {
+    font-size: 14px;
+  }
+
+  .especialidade-banner-imagem {
+    width: 100%;
+    height: 180px;
+  }
+
+  .especialidade-descricao {
+    margin: 30px 0;
+  }
+
+  .especialidade-descricao h3 {
+    font-size: 22px;
+  }
+
+  .especialidade-descricao p {
+    font-size: 14px;
+  }
+
+  .especialidade-informacoes {
+    grid-template-columns: 1fr;
+  }
+
+  .especialidade-info-card:last-child {
+    grid-column: auto;
+  }
+
+  .especialidade-info-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .especialidade-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+  }
+
+  .especialidade-botao {
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .especialidades-intro h1 {
+    font-size: 26px;
+  }
+
+  .especialidades-grid {
+    gap: 8px;
+  }
+
+  .especialidade-card {
+    padding: 12px;
+  }
+
+  .especialidade-card-titulo {
+    font-size: 13px;
+  }
+
+  .especialidade-conteudo {
+    padding: 14px;
+  }
+
+  .especialidade-banner {
+    padding: 20px;
+  }
+}
+
+
+</style>
+
+    <title>HYGÉIA / MAPA DAS UBS.</title>
+</head>
+<body>
+    
+    <header>
+    
+    <span class="logo">
+      <img src="IMG/logo/HYGEIA-logo.jpg">
+    </span>
+    
+    <nav class="desktop-menu">
+      <ul>
+        <li><a href="homepage(teste).html">INICIO</a></li>
+        <li><a href="#">CONSULTAS</a></li>
+        <li><a href="#">UBS</a></li>
+        <li><a href="#">DÚVIDAS</a></li>
+        <li><a href="#">CAMPANHAS</a></li>
+        <li class="abrir-subsecoes">
+          <a href="#">
+            EXPLORAR  
+            
+          <img src="IMG/icones/HYGEIA-sinal-de-mais.png" alt="abrir sessões">
+          </a>
+        </li>
+      </ul>
+      
+      <div class="explorar-card">
+        <span class="grupo-sessoes">
+          <h3>Agendamentos</h3>
+         
+         <ul>
+           <li><a href="#">Minhas Consultas</a></li>
+           <li><a href="#">Calendário</a></li>
+           <li><a href="#">Histórico</a></li>
+           <li><a href="#">Exames</a></li>
+         </ul>
+        </span>
+
+        <span class="grupo-sessoes">
+          <h3>Saúde</h3>
+
+          <ul>
+            <li><a href="#">UBS Próximas</a></li>
+            <li><a href="#">Campanhas</a></li>
+            <li><a href="#">Vacinação</a></li>
+            <li><a href="#">Orientações</a></li>
+          </ul>
+        </span>
+
+        <span class="grupo-sessoes menor">
+          <h3>Conta</h3>
+
+          <ul>
+          <li><a href="#">Perfil</a></li>
+          <li><a href="#">Configurações</a></li>
+          </ul>
+        </span>
+        
+      </div>
+    </nav>
+    
+    <div class="header-buttons">
+      <button>CADASTRAR</button>
+      <button>ENTRAR</button>
+    </div>
+    
+    <div class="menu-hamburger">
+      <span class="barra"></span>
+      <span class="barra"></span>
+      <span class="barra"></span>
+    </div>
+  </header>
+  
+  <div class="menu-container">
+    
+    <div class="logo-and-x">
+    <div class="menu-open">
+      <span class="barra"></span>
+      <span class="barra"></span>
+    </div>
+    
+    <span class="logo">
+      <img src="IMG/logo/HYGEIA-logo.jpg">
+    </span>
+    </div>
+      
+    <nav class="mobile-menu">
+      <ul>
+        <li><a href="#">SOBRE</a></li>
+        <li><a href="#">CONSULTAS</a></li>
+        <li><a href="#">UBS</a></li>
+        <li><a href="#">DÚVIDAS</a></li>
+        <li><a href="#">CAMPANHAS</a></li>
+        <li class="abrir-subsecoes">
+          <a href="#">
+            EXPLORAR  
+            
+          <img src="IMG/icones/HYGEIA-sinal-de-mais.png" width="36px"alt="abrir sessões">
+          </a>
+        </li>
+      </ul>
+      
+      <div class="explorar-card">
+        <span class="grupo-sessoes">
+         <h3>Agendamentos</h3>
+         
+         <ul>
+           <li><a href="#">Minhas Consultas</a></li>
+           <li><a href="#">Calendário</a></li>
+           <li><a href="#">Histórico</a></li>
+           <li><a href="#">Exames</a></li>
+         </ul>
+        </span>
+
+        <span class="grupo-sessoes">
+          <h3>Saúde</h3>
+
+          <ul>
+            <li><a href="#">UBS Próximas</a></li>
+            <li><a href="#">Campanhas</a></li>
+            <li><a href="#">Vacinação</a></li>
+            <li><a href="#">Orientações</a></li>
+          </ul>
+        </span>
+
+        <span class="grupo-sessoes menor">
+          <h3>Conta</h3>
+
+          <ul>
+          <li><a href="#">Perfil</a></li>
+          <li><a href="#">Configurações</a></li>
+          </ul>
+        </span>
+        
+      </div>
+    </nav>
+    
+      <span class="responsive-buttons">
+        <button>CADASTRAR</button>
+        <button>ENTRAR</button>
+      </span>
+    
+  </div>
+
+    <!--BARRA DE PESQUISA-->
+<div class="barra-de-pesquisa">
+    <input type="text" placeholder="Pesquisar...">
+    
+    <button>
+      <img src="IMG/icones/HYGEIA-lupa-icone.png"> 
+    </button>
+  </div>
+  
+  
+  <!--conteudo aqui-->
+  
+
+<section class="especialidades-secao">
+
+  <div class="especialidades-container">
+
+    <div class="especialidades-intro">
+      <span class="especialidades-etiqueta">
+        HYGÉIA / ESPECIALIDADES
+      </span>
+
+      <h1>Conheça nossas especialidades</h1>
+
+      <p>
+        Descubra os serviços de saúde, os cuidados oferecidos
+        e as informações sobre cada especialidade.
+      </p>
+
+      <div class="especialidades-busca">
+        <input
+          type="search"
+          id="buscaEspecialidade"
+          placeholder="Buscar especialidade..."
+          aria-label="Buscar especialidade"
+        >
+      </div>
+    </div>
+
+    <div class="especialidades-navegacao">
+
+      <div class="especialidades-titulo">
+        <h2>Especialidades disponíveis</h2>
+
+        <p>
+          Selecione uma especialidade para conhecer seus serviços.
+        </p>
+      </div>
+
+      <div
+        class="especialidades-grid"
+        id="especialidadesGrid"
+      ></div>
+
+    </div>
+
+    <article
+      class="especialidade-conteudo"
+      id="especialidadeConteudo"
+      aria-live="polite"
+    >
+
+      <div class="especialidade-banner">
+
+        <div class="especialidade-banner-texto">
+          <span>ESPECIALIDADE</span>
+
+          <h2 id="especialidadeNome">
+            Clínica Geral
+          </h2>
+
+          <p id="especialidadeResumo">
+            Informações sobre os atendimentos e cuidados.
+          </p>
+        </div>
+
+        <div class="especialidade-banner-imagem">
+          <img
+            id="especialidadeImagem"
+            src="../IMG/especialidade-clinica-geral.png"
+            alt=""
+          >
+        </div>
+
+      </div>
+
+      <div class="especialidade-descricao">
+
+        <h3>Sobre a especialidade</h3>
+
+        <p id="especialidadeDescricao"></p>
+
+      </div>
+
+      <div class="especialidade-informacoes">
+
+        <div class="especialidade-info-card">
+
+          <div class="especialidade-info-titulo">
+            <span class="especialidade-numero">01</span>
+
+            <h3>O que oferece?</h3>
+          </div>
+
+          <ul id="especialidadeServicos"></ul>
+
+        </div>
+
+        <div class="especialidade-info-card">
+
+          <div class="especialidade-info-titulo">
+            <span class="especialidade-numero">02</span>
+
+            <h3>Exames relacionados</h3>
+          </div>
+
+          <ul id="especialidadeExames"></ul>
+
+        </div>
+
+        <div class="especialidade-info-card">
+
+          <div class="especialidade-info-titulo">
+            <span class="especialidade-numero">03</span>
+
+            <h3>Encaminhamentos</h3>
+          </div>
+
+          <ul id="especialidadeEncaminhamentos"></ul>
+
+        </div>
+
+      </div>
+
+      <div class="especialidade-aviso">
+        <p>
+          A indicação de exames e encaminhamentos depende
+          da avaliação do profissional de saúde e dos
+          protocolos da rede pública.
+        </p>
+      </div>
+
+      <div class="especialidade-cta">
+
+        <div>
+          <h3>Precisa de atendimento?</h3>
+
+          <p>
+            Acesse a área de consultas para conhecer
+            as opções disponíveis.
+          </p>
+        </div>
+
+        <a href="../html/index2.html" class="especialidade-botao">
+          ACESSAR CONSULTAS
+        </a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+  
+  
+  
+  
+    <footer>
+    
+    <div class="footer-header">
+      
+      <span class="footer-logo">
+        <img src="IMG/logo/HYGEIA-Logo-footer.png" alt="logo">
+      </span>
+      
+    <nav class="nav-footer">
+      <ul>
+        <li><a href="homepage(teste).html">INICIO</a></li>
+        <li><a href="#">CONSULTAS</a></li>
+        <li><a href="#">UBS</a></li>
+        <li><a href="#">DÚVIDAS</a></li>
+        <li><a href="#">CAMPANHAS</a></li>
+        <!--<li><a href="#">SUPORTE</a></li>-->
+    </ul>
+    </nav>
+    
+    <div class="buttons-footer">
+      <button>CADASTRAR</button>
+      <button>ENTRAR</button>
+    </div>
+    
+  </div>
+    
+    <hr class="line-footer">
+    
+    <div class="footer-items">
+      
+      <div class="links-footer">
+        
+        <span class="links-items">
+          <p class="links-title">RECURSOS</p>
+          <ul>
+            <li><a href="#">Agendamentos</a></li>
+            <li><a href="#">Meus Documentos</a></li>
+            <li><a href="#">lembretes e notificações</a></li>
+            <li><a href="#">Meus dados</a></li>
+            <li><a href="#">Histórico</a></li>
+            <li><a href="#">Contanto</a></li>
+            <li><a href="#">cadastro Família</a></li>
+          </ul>
+        </span>
+        
+        <span class="links-items">
+         <p class="links-title">UTILITÁRIOS</p>
+          <ul>
+            <li><a href="#">Politica e Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Acessibilidade</a></li>
+            <li><a href="#">Suporte Técnico</a></li>
+            <li><a href="#">Status do Sistema</a></li>
+            <li><a href="#">Relatar um Problema</a></li>
+          </ul>
+        </span>
+        
+        <span class="links-items">
+         <p class="links-title">INSTITUCIONAL</p>
+          <ul>
+            <li><a href="#">Sobre o Projeto</a></li>
+            <li><a href="#">Equipe de Desenvolvimento</a></li>
+            <li><a href="#">Mapa das UBS</a></li>
+            <li><a href="#">Profissionais</a></li>
+            <li><a href="#">Parcerias</a></li>
+            <li><a href="#">Municipios e Estados</a></li>
+          </ul>
+        </span>
+        
+      </div>
+        
+        <div class="form-email">
+          <p class="form-title">INSCREVA-SE PARA RECEBER<br>NOVIDADES</p>
+          <form  id="formNewsletter">
+            <input type="email" id="emailNewsletter" placeholder="email..." required>
+            <button>enviar</button>
+          </form>
+        </div>
+       
+      </div>
+      
+   <hr class="line-footer">
+    
+      <div class="footer-bottom">
+        <p>©<span class="time">2025</span> HYGÉIA — conectando você ao seu bem estar.</p>
+
+      <div class="rede-social-icons">
+        <span class="icon-footer">
+          <img src="IMG/icones/HYGEIA-instagram_icon.png" alt="instagram">
+        </span>
+        <span class="icon-footer">
+          <img src="IMG/icones/HYGEIA-twitter-x_icon.png" alt="twitter/x">
+        </span>
+        <span class="icon-footer">
+          <img src="IMG/icones/HYGEIA-youtube_icon.png" alt="youtube">
+        </span>
+        <span class="icon-footer">
+          <img src="IMG/icones/HYGEIA-facebook_icon.png" alt="facebook">
+        </span>
+      </div>
+      
+      </div>
+        
+  </footer>
+
+</body>
+</html>

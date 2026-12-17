@@ -1,0 +1,415 @@
+.mapa-ubs-secao{
+  width: 100%;
+  padding: 70px 0;
+  background: #ffffff;
+}
+
+.mapa-ubs-container{
+  width: 1200px;
+  min-height: 650px;
+  margin: 0 auto;
+  background: #eef6ff;
+  border: 3px solid #003875;
+  border-radius: 35px;
+  padding: 35px;
+  box-sizing: border-box;
+  box-shadow: 0 15px 45px rgba(0, 55, 117, .12);
+}
+
+.mapa-ubs-header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.mapa-ubs-tag{
+  display: block;
+  margin-bottom: 7px;
+  color: #168cff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.mapa-ubs-titulo h2{
+  margin: 0;
+  color: #003875;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.mapa-ubs-titulo p{
+  margin: 8px 0 0;
+  color: #5d7185;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+}
+
+.mapa-localizacao-btn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 210px;
+  height: 48px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 14px;
+  background: #168cff;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.mapa-localizacao-btn span{
+  font-size: 22px;
+}
+
+.mapa-localizacao-btn:hover{
+  background: #0074df;
+  transform: translateY(-2px);
+}
+
+.mapa-ubs-content{
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 22px;
+  height: 480px;
+}
+
+.mapa-wrapper{
+  position: relative;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  border: 3px solid #2e88ff;
+  border-radius: 25px;
+  background: #dceeff;
+}
+
+.mapa-ubs{
+  width: 100%;
+  height: 100%;
+}
+
+.mapa-overlay{
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+}
+
+.mapa-status{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .95);
+  box-shadow: 0 5px 18px rgba(0, 55, 117, .15);
+  color: #003875;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-ponto{
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #168cff;
+}
+
+.ubs-mapa-lista{
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  padding: 22px;
+  box-sizing: border-box;
+  border: 2px solid #c7e2ff;
+  border-radius: 25px;
+  background: #ffffff;
+}
+
+.ubs-lista-header{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.ubs-lista-header span{
+  color: #168cff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.ubs-lista-header h3{
+  margin: 4px 0 0;
+  color: #003875;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 21px;
+}
+
+.ubs-lista-fechar{
+  display: none;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 9px;
+  background: #eef6ff;
+  color: #003875;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.ubs-mapa-busca{
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  height: 44px;
+  padding: 0 13px;
+  box-sizing: border-box;
+  border: 2px solid #d7e8f8;
+  border-radius: 12px;
+  background: #f8fbff;
+  transition: .2s ease;
+}
+
+.ubs-mapa-busca:focus-within{
+  border-color: #168cff;
+  background: #ffffff;
+}
+
+.busca-icone{
+  color: #168cff;
+  font-size: 20px;
+}
+
+.ubs-mapa-busca input{
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #003875;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+}
+
+.ubs-mapa-busca input::placeholder{
+  color: #8ba0b4;
+}
+
+.ubs-mapa-resultados{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+  padding-right: 5px;
+  overflow-y: auto;
+}
+
+.ubs-mapa-resultados::-webkit-scrollbar{
+  width: 6px;
+}
+
+.ubs-mapa-resultados::-webkit-scrollbar-track{
+  background: #eef6ff;
+  border-radius: 10px;
+}
+
+.ubs-mapa-resultados::-webkit-scrollbar-thumb{
+  background: #8fc5ff;
+  border-radius: 10px;
+}
+
+.ubs-mapa-card{
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 10px;
+  padding: 13px;
+  border: 2px solid #e0edf8;
+  border-radius: 15px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.ubs-mapa-card:hover{
+  border-color: #168cff;
+  background: #f5faff;
+  transform: translateY(-1px);
+}
+
+.ubs-card-icone{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: #e7f3ff;
+  color: #168cff;
+  font-family: Arial, sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.ubs-card-info{
+  min-width: 0;
+}
+
+.ubs-card-info h4{
+  margin: 0;
+  overflow: hidden;
+  color: #003875;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ubs-card-info span{
+  display: block;
+  margin-top: 3px;
+  color: #168cff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ubs-card-info p{
+  margin: 5px 0 0;
+  overflow: hidden;
+  color: #71869a;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ubs-mapa-vazio{
+  padding: 30px 15px;
+  text-align: center;
+}
+
+.ubs-vazio-icone{
+  display: block;
+  color: #168cff;
+  font-size: 30px;
+}
+
+.ubs-mapa-vazio h4{
+  margin: 8px 0 5px;
+  color: #003875;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+}
+
+.ubs-mapa-vazio p{
+  margin: 0;
+  color: #71869a;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1250px){
+
+  .mapa-ubs-container{
+    width: calc(100% - 50px);
+  }
+
+}
+
+@media (max-width: 900px){
+
+  .mapa-ubs-container{
+    padding: 25px;
+  }
+
+  .mapa-ubs-header{
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mapa-localizacao-btn{
+    width: 100%;
+  }
+
+  .mapa-ubs-content{
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .mapa-wrapper{
+    height: 420px;
+  }
+
+  .ubs-mapa-lista{
+    height: 400px;
+  }
+
+}
+
+@media (max-width: 600px){
+
+  .mapa-ubs-secao{
+    padding: 40px 0;
+  }
+
+  .mapa-ubs-container{
+    width: calc(100% - 24px);
+    min-height: auto;
+    padding: 18px;
+    border-radius: 25px;
+  }
+
+  .mapa-ubs-titulo h2{
+    font-size: 24px;
+  }
+
+  .mapa-ubs-titulo p{
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .mapa-ubs-content{
+    gap: 15px;
+  }
+
+  .mapa-wrapper{
+    height: 330px;
+    border-radius: 20px;
+  }
+
+  .ubs-mapa-lista{
+    height: 370px;
+    padding: 17px;
+    border-radius: 20px;
+  }
+
+  .ubs-mapa-card{
+    padding: 11px;
+  }
+
+}
+
+
+
